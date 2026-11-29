@@ -1,0 +1,249 @@
+- aircraft_type: &id006
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 186
+    noise_profile: 2
+    notes: Airbus A320 family, Spirit Airlines (NKS) overflies Pennington
+    typical_cruise_ft: 37000
+  altitude_ft: 9850
+  baro_altitude_ft: 9850
+  callsign: JBU2144
+  distance_nm: 11.876
+  estimated_db: 42.8
+  ground_speed_kts: 319.7
+  heading_deg: 43.73
+  icao24: a80d40
+  latitude: 40.197392
+  lead_exposure_score: 0.0
+  longitude: -74.976696
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-11-29 01:49:46.001000
+  registration: N618JB
+  registration_country: United States
+  source: adsbhub
+  squawk: '5722'
+  timestamp: *id001
+  typecode: A320
+  vertical_rate_fpm: -832
+- aircraft_type: &id008
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 3400
+  baro_altitude_ft: 3400
+  callsign: MXY1613
+  distance_nm: 7.189
+  estimated_db: 37.2
+  ground_speed_kts: 188.4
+  heading_deg: 217.23
+  icao24: a1c88f
+  latitude: 40.228638
+  lead_exposure_score: 0.0
+  longitude: -74.863464
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-11-29 01:49:46.001000
+  registration: N214BZ
+  registration_country: United States
+  source: adsbhub
+  squawk: '3355'
+  timestamp: *id002
+  typecode: BCS3
+  vertical_rate_fpm: 1917
+- aircraft_type: &id004
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 194
+    noise_profile: 1
+    notes: Airbus A320neo (new engine option), quieter than classic A320. Frontier/Allegiant
+      at KTTN.
+    typical_cruise_ft: 39000
+  altitude_ft: 0
+  baro_altitude_ft: 0
+  callsign: FFT1689
+  distance_nm: 3.703
+  estimated_db: null
+  ground_speed_kts: 0.0
+  heading_deg: null
+  icao24: a44e59
+  latitude: 40.276382
+  lead_exposure_score: 0.0
+  longitude: -74.817688
+  on_ground: true
+  position_source: ADS-B
+  query_timestamp: &id003 2026-11-29 01:49:46.001000
+  registration: N377FR
+  registration_country: United States
+  source: adsbhub
+  squawk: '6076'
+  timestamp: *id003
+  typecode: A20N
+  vertical_rate_fpm: null
+- aircraft_type: *id004
+  altitude_ft: 26725
+  baro_altitude_ft: 26725
+  callsign: FFT3133
+  distance_nm: 11.262
+  estimated_db: 42.7
+  ground_speed_kts: 336.7
+  heading_deg: 231.63
+  icao24: a5363e
+  latitude: 40.511806
+  lead_exposure_score: 0.0
+  longitude: -74.711151
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-11-29 01:49:46.001000
+  registration: N435FR
+  registration_country: United States
+  source: adsbhub
+  squawk: '2602'
+  timestamp: *id005
+  typecode: A20N
+  vertical_rate_fpm: 1280
+- aircraft_type: *id006
+  altitude_ft: 6125
+  baro_altitude_ft: 6125
+  callsign: JBU128
+  distance_nm: 10.662
+  estimated_db: 43.7
+  ground_speed_kts: 263.8
+  heading_deg: 10.93
+  icao24: a6a3c2
+  latitude: 40.479452
+  lead_exposure_score: 0.0
+  longitude: -74.655221
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id007 2026-11-29 01:49:46.001000
+  registration: N527JL
+  registration_country: United States
+  source: adsbhub
+  squawk: '2710'
+  timestamp: *id007
+  typecode: A320
+  vertical_rate_fpm: 0
+- aircraft_type: *id008
+  altitude_ft: 4125
+  baro_altitude_ft: 4125
+  callsign: N2167A
+  distance_nm: 18.166
+  estimated_db: 29.1
+  ground_speed_kts: 119.4
+  heading_deg: 238.71
+  icao24: a1d31a
+  latitude: 40.618423
+  lead_exposure_score: 0.0
+  longitude: -74.654175
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id009 2026-11-29 01:49:46.001000
+  registration: N2167A
+  registration_country: United States
+  source: adsbhub
+  squawk: '4274'
+  timestamp: *id009
+  typecode: P32R
+  vertical_rate_fpm: 0
+- aircraft_type: *id008
+  altitude_ft: 17075
+  baro_altitude_ft: 17075
+  callsign: ANZ1
+  distance_nm: 8.219
+  estimated_db: 35.5
+  ground_speed_kts: 370.1
+  heading_deg: 257.99
+  icao24: c8234f
+  latitude: 40.254139
+  lead_exposure_score: 0.0
+  longitude: -74.642986
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id010 2026-11-29 01:49:46.001000
+  registration: ZK-NZJ
+  registration_country: Unknown
+  source: adsbhub
+  squawk: '2774'
+  timestamp: *id010
+  typecode: B789
+  vertical_rate_fpm: 1689
+- aircraft_type:
+    category: business-jet-large
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 14
+    noise_profile: 2
+    notes: Bombardier Challenger 300/350, very common at KTTN
+    typical_cruise_ft: 45000
+  altitude_ft: 4125
+  baro_altitude_ft: 4125
+  callsign: LXJ350
+  distance_nm: 14.959
+  estimated_db: 21.8
+  ground_speed_kts: 250.7
+  heading_deg: 4.35
+  icao24: a3203b
+  latitude: 40.49109
+  lead_exposure_score: 0.0
+  longitude: -74.534621
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id011 2026-11-29 01:49:46.001000
+  registration: N300KH
+  registration_country: United States
+  source: adsbhub
+  squawk: '1334'
+  timestamp: *id011
+  typecode: CL30
+  vertical_rate_fpm: 0
+- aircraft_type: *id008
+  altitude_ft: 10150
+  baro_altitude_ft: 10150
+  callsign: RPA4713
+  distance_nm: 14.608
+  estimated_db: 31.0
+  ground_speed_kts: 385.9
+  heading_deg: 72.5
+  icao24: a4e181
+  latitude: 40.438905
+  lead_exposure_score: 0.0
+  longitude: -74.500226
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id012 2026-11-29 01:49:46.001000
+  registration: N413YX
+  registration_country: United States
+  source: adsbhub
+  squawk: '7416'
+  timestamp: *id012
+  typecode: E75L
+  vertical_rate_fpm: 64
+- aircraft_type: *id006
+  altitude_ft: 9775
+  baro_altitude_ft: 9775
+  callsign: JBU1272
+  distance_nm: 15.813
+  estimated_db: 40.3
+  ground_speed_kts: 311.9
+  heading_deg: 43.83
+  icao24: a87898
+  latitude: 40.212987
+  lead_exposure_score: 0.0
+  longitude: -74.481812
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id013 2026-11-29 01:49:46.001000
+  registration: N645JB
+  registration_country: United States
+  source: adsbhub
+  squawk: '3334'
+  timestamp: *id013
+  typecode: A320
+  vertical_rate_fpm: -1792
