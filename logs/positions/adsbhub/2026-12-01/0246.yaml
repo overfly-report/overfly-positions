@@ -1,0 +1,219 @@
+- aircraft_type: &id009
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 16925
+  baro_altitude_ft: 16925
+  callsign: EDV5040
+  distance_nm: 17.22
+  estimated_db: 29.5
+  ground_speed_kts: 336.0
+  heading_deg: 240.0
+  icao24: ac98c1
+  latitude: 40.559509
+  lead_exposure_score: 0.0
+  longitude: -75.021973
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-01 02:46:13.500000
+  registration: N910XJ
+  registration_country: United States
+  source: adsbhub
+  squawk: '3350'
+  timestamp: *id001
+  typecode: CRJ9
+  vertical_rate_fpm: 0
+- aircraft_type:
+    category: business-jet-large
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 14
+    noise_profile: 2
+    notes: Bombardier Challenger 300/350, very common at KTTN
+    typical_cruise_ft: 45000
+  altitude_ft: 25625
+  baro_altitude_ft: 25625
+  callsign: VJA320
+  distance_nm: 12.407
+  estimated_db: 23.0
+  ground_speed_kts: 333.0
+  heading_deg: 263.79
+  icao24: a36f1d
+  latitude: 40.166202
+  lead_exposure_score: 0.0
+  longitude: -74.947045
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-01 02:46:13.500000
+  registration: N320JE
+  registration_country: United States
+  source: adsbhub
+  squawk: '1146'
+  timestamp: *id002
+  typecode: CL30
+  vertical_rate_fpm: 2927
+- aircraft_type: &id006
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 200
+    noise_profile: 1
+    notes: Boeing 737 MAX 8, quieter CFM LEAP engines. Allegiant at KTTN.
+    typical_cruise_ft: 41000
+  altitude_ft: 8075
+  baro_altitude_ft: 8075
+  callsign: DWI2362
+  distance_nm: 5.092
+  estimated_db: 49.9
+  ground_speed_kts: 297.2
+  heading_deg: 47.18
+  icao24: 0c4182
+  latitude: 40.278207
+  lead_exposure_score: 0.0
+  longitude: -74.872887
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id003 2026-12-01 02:46:13.500000
+  registration: HI1026
+  registration_country: Unknown
+  source: adsbhub
+  squawk: '4156'
+  timestamp: *id003
+  typecode: B38M
+  vertical_rate_fpm: -960
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 194
+    noise_profile: 1
+    notes: Airbus A320neo (new engine option), quieter than classic A320. Frontier/Allegiant
+      at KTTN.
+    typical_cruise_ft: 39000
+  altitude_ft: 0
+  baro_altitude_ft: 0
+  callsign: FFT1689
+  distance_nm: 3.699
+  estimated_db: null
+  ground_speed_kts: 1.9
+  heading_deg: null
+  icao24: a4798f
+  latitude: 40.27631
+  lead_exposure_score: 0.0
+  longitude: -74.81716
+  on_ground: true
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-01 02:46:13.500000
+  registration: N388FR
+  registration_country: United States
+  source: adsbhub
+  squawk: '2653'
+  timestamp: *id004
+  typecode: A20N
+  vertical_rate_fpm: null
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 160
+    noise_profile: 2
+    notes: Airbus A319, Allegiant Air uses at KTTN (FLL/PIE routes)
+    typical_cruise_ft: 37000
+  altitude_ft: 5925
+  baro_altitude_ft: 5925
+  callsign: UAL545
+  distance_nm: 6.69
+  estimated_db: 47.7
+  ground_speed_kts: 280.1
+  heading_deg: 61.42
+  icao24: abacd2
+  latitude: 40.363723
+  lead_exposure_score: 0.0
+  longitude: -74.647792
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-01 02:46:13.500000
+  registration: N851UA
+  registration_country: United States
+  source: adsbhub
+  squawk: '4011'
+  timestamp: *id005
+  typecode: A319
+  vertical_rate_fpm: -832
+- aircraft_type: *id006
+  altitude_ft: 37000
+  baro_altitude_ft: 37000
+  callsign: ROU1885
+  distance_nm: 15.886
+  estimated_db: 39.7
+  ground_speed_kts: 533.3
+  heading_deg: 43.94
+  icao24: c050c4
+  latitude: 40.103077
+  lead_exposure_score: 0.0
+  longitude: -74.620077
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id007 2026-12-01 02:46:13.500000
+  registration: C050C4
+  registration_country: Canada
+  source: adsbhub
+  squawk: '2517'
+  timestamp: *id007
+  typecode: B38M
+  vertical_rate_fpm: -64
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 220
+    noise_profile: 1
+    notes: Airbus A321neo
+    typical_cruise_ft: 39000
+  altitude_ft: 16925
+  baro_altitude_ft: 16925
+  callsign: DAL784
+  distance_nm: 12.6
+  estimated_db: 42.1
+  ground_speed_kts: 341.1
+  heading_deg: 263.6
+  icao24: a6833b
+  latitude: 40.196091
+  lead_exposure_score: 0.0
+  longitude: -74.581421
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id008 2026-12-01 02:46:13.500000
+  registration: N519DT
+  registration_country: United States
+  source: adsbhub
+  squawk: '7120'
+  timestamp: *id008
+  typecode: A21N
+  vertical_rate_fpm: 0
+- aircraft_type: *id009
+  altitude_ft: 2875
+  baro_altitude_ft: 2875
+  callsign: LXJ611
+  distance_nm: 17.322
+  estimated_db: 29.5
+  ground_speed_kts: 249.1
+  heading_deg: 42.72
+  icao24: a7f308
+  latitude: 40.520966
+  lead_exposure_score: 0.0
+  longitude: -74.499939
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id010 2026-12-01 02:46:13.500000
+  registration: N611FX
+  registration_country: United States
+  source: adsbhub
+  squawk: '1416'
+  timestamp: *id010
+  typecode: E550
+  vertical_rate_fpm: 66
