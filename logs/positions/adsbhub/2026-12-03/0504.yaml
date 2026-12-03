@@ -1,0 +1,110 @@
+- aircraft_type:
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: "Cessna Skyhawk \u2014 most common aircraft in US. The primary source of\
+      \ pattern noise at 39N and KTTN. Audible for 3-5 min per pass at 1500ft AGL."
+    typical_cruise_ft: 8000
+  altitude_ft: 0
+  baro_altitude_ft: 0
+  callsign: N21019
+  distance_nm: 3.337
+  estimated_db: null
+  ground_speed_kts: 6.8
+  heading_deg: null
+  icao24: a1bc1f
+  latitude: 40.282117
+  lead_exposure_score: 0.0
+  longitude: -74.814991
+  on_ground: true
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-03 05:04:33
+  registration: N21019
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id001
+  typecode: C172
+  vertical_rate_fpm: null
+- aircraft_type:
+    category: turboprop-single
+    engine_count: 1
+    engine_type: turboprop
+    max_seats: 14
+    noise_profile: 3
+    notes: Cessna Caravan, utility turboprop, FedEx/Amazon feeder
+    typical_cruise_ft: 12000
+  altitude_ft: 4650
+  baro_altitude_ft: 4650
+  callsign: MTN7303
+  distance_nm: 10.611
+  estimated_db: 31.8
+  ground_speed_kts: 168.9
+  heading_deg: 40.2
+  icao24: adc5b8
+  latitude: 40.469024
+  lead_exposure_score: 0.0
+  longitude: -74.639178
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-03 05:04:33
+  registration: N987FX
+  registration_country: United States
+  source: adsbhub
+  squawk: '2116'
+  timestamp: *id002
+  typecode: C208
+  vertical_rate_fpm: 0
+- aircraft_type: &id004
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 34975
+  baro_altitude_ft: 34975
+  callsign: DAL865
+  distance_nm: 17.374
+  estimated_db: 29.1
+  ground_speed_kts: 478.6
+  heading_deg: 54.78
+  icao24: a41b89
+  latitude: 40.137314
+  lead_exposure_score: 0.0
+  longitude: -74.51062
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id003 2026-12-03 05:04:33
+  registration: N364DX
+  registration_country: United States
+  source: adsbhub
+  squawk: '3133'
+  timestamp: *id003
+  typecode: A321
+  vertical_rate_fpm: 0
+- aircraft_type: *id004
+  altitude_ft: 31000
+  baro_altitude_ft: 31000
+  callsign: DAL36
+  distance_nm: 15.482
+  estimated_db: 30.1
+  ground_speed_kts: 490.5
+  heading_deg: 42.44
+  icao24: ab8c19
+  latitude: 40.208145
+  lead_exposure_score: 0.0
+  longitude: -74.493484
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-03 05:04:33
+  registration: N843MH
+  registration_country: United States
+  source: adsbhub
+  squawk: '2044'
+  timestamp: *id005
+  typecode: B764
+  vertical_rate_fpm: 0
