@@ -1,0 +1,109 @@
+- aircraft_type:
+    category: business-jet-large
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 14
+    noise_profile: 2
+    notes: Bombardier Challenger 300/350, very common at KTTN
+    typical_cruise_ft: 45000
+  altitude_ft: 9625
+  baro_altitude_ft: 9625
+  callsign: VJA545
+  distance_nm: 15.991
+  estimated_db: 21.2
+  ground_speed_kts: 296.1
+  heading_deg: 35.52
+  icao24: a6ec95
+  latitude: 40.296036
+  lead_exposure_score: 0.0
+  longitude: -75.135498
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-04 04:31:59.500000
+  registration: N545XJ
+  registration_country: United States
+  source: adsbhub
+  squawk: '1623'
+  timestamp: *id001
+  typecode: CL30
+  vertical_rate_fpm: -1722
+- aircraft_type: &id004
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 2475
+  baro_altitude_ft: 2475
+  callsign: N60QJ
+  distance_nm: 11.597
+  estimated_db: 33.0
+  ground_speed_kts: 176.7
+  heading_deg: 56.31
+  icao24: a7c64d
+  latitude: 40.181763
+  lead_exposure_score: 0.0
+  longitude: -74.944824
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-04 04:31:59.500000
+  registration: N60QJ
+  registration_country: United States
+  source: adsbhub
+  squawk: '1470'
+  timestamp: *id002
+  typecode: GA6C
+  vertical_rate_fpm: -1024
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 189
+    noise_profile: 2
+    notes: Boeing 737-800, Southwest/United
+    typical_cruise_ft: 37000
+  altitude_ft: 9750
+  baro_altitude_ft: 9750
+  callsign: DAL1703
+  distance_nm: 10.558
+  estimated_db: 43.8
+  ground_speed_kts: 380.3
+  heading_deg: 111.44
+  icao24: a4463e
+  latitude: 40.508966
+  lead_exposure_score: 0.0
+  longitude: -74.809404
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id003 2026-12-04 04:31:59.500000
+  registration: N3749D
+  registration_country: United States
+  source: adsbhub
+  squawk: '2102'
+  timestamp: *id003
+  typecode: B738
+  vertical_rate_fpm: 0
+- aircraft_type: *id004
+  altitude_ft: 0
+  baro_altitude_ft: 0
+  callsign: N30QJ
+  distance_nm: 3.178
+  estimated_db: null
+  ground_speed_kts: 0.6
+  heading_deg: null
+  icao24: a31e60
+  latitude: 40.283095
+  lead_exposure_score: 0.0
+  longitude: -74.807796
+  on_ground: true
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-04 04:31:59.500000
+  registration: N30QJ
+  registration_country: United States
+  source: adsbhub
+  squawk: '1473'
+  timestamp: *id005
+  typecode: GA6C
+  vertical_rate_fpm: null
