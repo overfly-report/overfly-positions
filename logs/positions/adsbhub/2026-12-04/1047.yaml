@@ -1,0 +1,80 @@
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 160
+    noise_profile: 2
+    notes: Airbus A319, Allegiant Air uses at KTTN (FLL/PIE routes)
+    typical_cruise_ft: 37000
+  altitude_ft: 34000
+  baro_altitude_ft: 34000
+  callsign: AAL712
+  distance_nm: 14.667
+  estimated_db: 40.4
+  ground_speed_kts: 416.0
+  heading_deg: 221.2
+  icao24: aa35e1
+  latitude: 40.535873
+  lead_exposure_score: 0.0
+  longitude: -74.969704
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-04 10:47:40.500000
+  registration: N757UW
+  registration_country: United States
+  source: adsbhub
+  squawk: '3446'
+  timestamp: *id001
+  typecode: A319
+  vertical_rate_fpm: 0
+- aircraft_type: &id003
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 30000
+  baro_altitude_ft: 30000
+  callsign: RPA4379
+  distance_nm: 15.334
+  estimated_db: 30.2
+  ground_speed_kts: 408.7
+  heading_deg: 229.76
+  icao24: a05470
+  latitude: 40.585968
+  lead_exposure_score: 0.0
+  longitude: -74.736328
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-04 10:47:40.500000
+  registration: N120HQ
+  registration_country: United States
+  source: adsbhub
+  squawk: '3556'
+  timestamp: *id002
+  typecode: E75L
+  vertical_rate_fpm: 64
+- aircraft_type: *id003
+  altitude_ft: 3675
+  baro_altitude_ft: 3675
+  callsign: N650MV
+  distance_nm: 12.191
+  estimated_db: 32.6
+  ground_speed_kts: 256.9
+  heading_deg: 327.24
+  icao24: a88de1
+  latitude: 40.249832
+  lead_exposure_score: 0.0
+  longitude: -74.546265
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-04 10:47:40.500000
+  registration: N650MV
+  registration_country: United States
+  source: adsbhub
+  squawk: '1522'
+  timestamp: *id004
+  typecode: GLF6
+  vertical_rate_fpm: -256
