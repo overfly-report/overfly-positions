@@ -1,0 +1,81 @@
+- aircraft_type: &id002
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: "Cessna Skyhawk \u2014 most common aircraft in US. The primary source of\
+      \ pattern noise at 39N and KTTN. Audible for 3-5 min per pass at 1500ft AGL."
+    typical_cruise_ft: 8000
+  altitude_ft: 1525
+  baro_altitude_ft: 1525
+  callsign: N790SP
+  distance_nm: 3.079
+  estimated_db: 46.5
+  ground_speed_kts: 72.5
+  heading_deg: 230.6
+  icao24: aab9a3
+  latitude: 40.339888
+  lead_exposure_score: 0.04
+  longitude: -74.722013
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-04 06:39:40
+  registration: N790SP
+  registration_country: United States
+  source: adsbhub
+  squawk: '5776'
+  timestamp: *id001
+  typecode: C172
+  vertical_rate_fpm: -320
+- aircraft_type: *id002
+  altitude_ft: 4200
+  baro_altitude_ft: 4200
+  callsign: N469FG
+  distance_nm: 13.978
+  estimated_db: 33.4
+  ground_speed_kts: 98.2
+  heading_deg: 35.47
+  icao24: a5bb8e
+  latitude: 40.122582
+  lead_exposure_score: 0.0
+  longitude: -74.661713
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id003 2026-12-04 06:39:40
+  registration: N469FG
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id003
+  typecode: C172
+  vertical_rate_fpm: 0
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 189
+    noise_profile: 2
+    notes: Boeing 737-800, Southwest/United
+    typical_cruise_ft: 37000
+  altitude_ft: 5700
+  baro_altitude_ft: 5700
+  callsign: AAL1079
+  distance_nm: 16.888
+  estimated_db: 39.8
+  ground_speed_kts: 290.9
+  heading_deg: 42.35
+  icao24: acaa77
+  latitude: 40.547744
+  lead_exposure_score: 0.0
+  longitude: -74.548603
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-04 06:39:40
+  registration: N915NN
+  registration_country: United States
+  source: adsbhub
+  squawk: '5772'
+  timestamp: *id004
+  typecode: B738
+  vertical_rate_fpm: -1472
