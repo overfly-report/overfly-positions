@@ -1,0 +1,80 @@
+- aircraft_type: &id003
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 8125
+  baro_altitude_ft: 8125
+  callsign: UAL3885
+  distance_nm: 2.34
+  estimated_db: 45.7
+  ground_speed_kts: 323.4
+  heading_deg: 47.13
+  icao24: a4495d
+  latitude: 40.362606
+  lead_exposure_score: 0.0
+  longitude: -74.754223
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-07 10:18:55.006000
+  registration: N37542
+  registration_country: United States
+  source: adsbhub
+  squawk: '2136'
+  timestamp: *id001
+  typecode: B39M
+  vertical_rate_fpm: -1088
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 200
+    noise_profile: 1
+    notes: Boeing 737 MAX 8, quieter CFM LEAP engines. Allegiant at KTTN.
+    typical_cruise_ft: 41000
+  altitude_ft: 11425
+  baro_altitude_ft: 11425
+  callsign: AAL1575
+  distance_nm: 18.175
+  estimated_db: 39.1
+  ground_speed_kts: 284.1
+  heading_deg: 242.08
+  icao24: a39781
+  latitude: 40.583817
+  lead_exposure_score: 0.0
+  longitude: -74.564331
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-07 10:18:55.006000
+  registration: N330TJ
+  registration_country: United States
+  source: adsbhub
+  squawk: '1670'
+  timestamp: *id002
+  typecode: B38M
+  vertical_rate_fpm: 896
+- aircraft_type: *id003
+  altitude_ft: 5225
+  baro_altitude_ft: 5225
+  callsign: UAL1649
+  distance_nm: 17.055
+  estimated_db: 29.7
+  ground_speed_kts: 296.2
+  heading_deg: 5.23
+  icao24: a12403
+  latitude: 40.527401
+  lead_exposure_score: 0.0
+  longitude: -74.515332
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-07 10:18:55.006000
+  registration: N17272
+  registration_country: United States
+  source: adsbhub
+  squawk: '2621'
+  timestamp: *id004
+  typecode: B37M
+  vertical_rate_fpm: -512
