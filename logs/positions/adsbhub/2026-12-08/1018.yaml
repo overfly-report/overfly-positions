@@ -1,0 +1,102 @@
+- aircraft_type: &id005
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 9300
+  baro_altitude_ft: 9300
+  callsign: UAL339
+  distance_nm: 9.136
+  estimated_db: 35.0
+  ground_speed_kts: 290.8
+  heading_deg: 42.91
+  icao24: a12a9e
+  latitude: 40.231064
+  lead_exposure_score: 0.0
+  longitude: -74.934875
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-08 10:18:48.015000
+  registration: N17411
+  registration_country: United States
+  source: adsbhub
+  squawk: '1001'
+  timestamp: *id001
+  typecode: B39M
+  vertical_rate_fpm: -1728
+- aircraft_type: &id003
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 200
+    noise_profile: 1
+    notes: Boeing 737 MAX 8, quieter CFM LEAP engines. Allegiant at KTTN.
+    typical_cruise_ft: 41000
+  altitude_ft: 19475
+  baro_altitude_ft: 19475
+  callsign: AAL1575
+  distance_nm: 9.33
+  estimated_db: 44.5
+  ground_speed_kts: 322.6
+  heading_deg: 245.26
+  icao24: a362a9
+  latitude: 40.488995
+  lead_exposure_score: 0.0
+  longitude: -74.77813
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-08 10:18:48.015000
+  registration: N317UW
+  registration_country: United States
+  source: adsbhub
+  squawk: '1167'
+  timestamp: *id002
+  typecode: B38M
+  vertical_rate_fpm: 2816
+- aircraft_type: *id003
+  altitude_ft: 5450
+  baro_altitude_ft: 5450
+  callsign: UAL1649
+  distance_nm: 6.595
+  estimated_db: 47.8
+  ground_speed_kts: 251.4
+  heading_deg: 35.78
+  icao24: a2b153
+  latitude: 40.432434
+  lead_exposure_score: 0.0
+  longitude: -74.723199
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-08 10:18:48.015000
+  registration: N27273
+  registration_country: United States
+  source: adsbhub
+  squawk: '0765'
+  timestamp: *id004
+  typecode: B38M
+  vertical_rate_fpm: -896
+- aircraft_type: *id005
+  altitude_ft: 32025
+  baro_altitude_ft: 32025
+  callsign: UPS1066
+  distance_nm: 19.478
+  estimated_db: 28.2
+  ground_speed_kts: 556.3
+  heading_deg: 71.99
+  icao24: a05cf0
+  latitude: 40.519999
+  lead_exposure_score: 0.0
+  longitude: -74.437117
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id006 2026-12-08 10:18:48.015000
+  registration: N122UP
+  registration_country: United States
+  source: adsbhub
+  squawk: '6764'
+  timestamp: *id006
+  typecode: A306
+  vertical_rate_fpm: -2176
