@@ -1,0 +1,81 @@
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 194
+    noise_profile: 1
+    notes: Airbus A320neo (new engine option), quieter than classic A320. Frontier/Allegiant
+      at KTTN.
+    typical_cruise_ft: 39000
+  altitude_ft: 11625
+  baro_altitude_ft: 11625
+  callsign: VOI1902
+  distance_nm: 19.117
+  estimated_db: 38.7
+  ground_speed_kts: 295.0
+  heading_deg: 43.21
+  icao24: 0d0e3a
+  latitude: 40.109222
+  lead_exposure_score: 0.0
+  longitude: -75.084686
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-11 09:35:47.501000
+  registration: XA-VSZ
+  registration_country: Mexico
+  source: adsbhub
+  squawk: '4224'
+  timestamp: *id001
+  typecode: A20N
+  vertical_rate_fpm: -1536
+- aircraft_type: &id003
+    category: commercial-widebody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 269
+    noise_profile: 2
+    notes: Boeing 767-300
+    typical_cruise_ft: 43000
+  altitude_ft: 9325
+  baro_altitude_ft: 9325
+  callsign: FDX1073
+  distance_nm: 8.886
+  estimated_db: 43.2
+  ground_speed_kts: 276.6
+  heading_deg: 43.1
+  icao24: a182ae
+  latitude: 40.233582
+  lead_exposure_score: 0.0
+  longitude: -74.931702
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-11 09:35:47.501000
+  registration: N197FE
+  registration_country: United States
+  source: adsbhub
+  squawk: '3146'
+  timestamp: *id002
+  typecode: B763
+  vertical_rate_fpm: -1024
+- aircraft_type: *id003
+  altitude_ft: 7425
+  baro_altitude_ft: 7425
+  callsign: UPS3098
+  distance_nm: 3.515
+  estimated_db: 50.9
+  ground_speed_kts: 270.7
+  heading_deg: 57.37
+  icao24: a44477
+  latitude: 40.291567
+  lead_exposure_score: 0.0
+  longitude: -74.736058
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-11 09:35:47.501000
+  registration: N374UP
+  registration_country: United States
+  source: adsbhub
+  squawk: '6653'
+  timestamp: *id004
+  typecode: B763
+  vertical_rate_fpm: -1024
