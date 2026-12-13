@@ -1,0 +1,160 @@
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 200
+    noise_profile: 1
+    notes: Boeing 737 MAX 8, quieter CFM LEAP engines. Allegiant at KTTN.
+    typical_cruise_ft: 41000
+  altitude_ft: 9600
+  baro_altitude_ft: 9600
+  callsign: SWA1678
+  distance_nm: 9.627
+  estimated_db: 44.6
+  ground_speed_kts: 370.8
+  heading_deg: 111.51
+  icao24: ac7218
+  latitude: 40.491788
+  lead_exposure_score: 0.0
+  longitude: -74.752787
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-13 04:04:26.001000
+  registration: N9004H
+  registration_country: United States
+  source: adsbhub
+  squawk: '1413'
+  timestamp: *id001
+  typecode: B38M
+  vertical_rate_fpm: 0
+- aircraft_type: &id003
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 186
+    noise_profile: 2
+    notes: Airbus A320 family, Spirit Airlines (NKS) overflies Pennington
+    typical_cruise_ft: 37000
+  altitude_ft: 5575
+  baro_altitude_ft: 5575
+  callsign: JBU1506
+  distance_nm: 6.456
+  estimated_db: 48.0
+  ground_speed_kts: 280.2
+  heading_deg: 47.02
+  icao24: aa589c
+  latitude: 40.409577
+  lead_exposure_score: 0.0
+  longitude: -74.688492
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-13 04:04:26.001000
+  registration: N766JB
+  registration_country: United States
+  source: adsbhub
+  squawk: '2105'
+  timestamp: *id002
+  typecode: A320
+  vertical_rate_fpm: -1024
+- aircraft_type: *id003
+  altitude_ft: 35000
+  baro_altitude_ft: 35000
+  callsign: JBU2919
+  distance_nm: 17.815
+  estimated_db: 38.9
+  ground_speed_kts: 474.5
+  heading_deg: 16.91
+  icao24: a6c013
+  latitude: 40.619248
+  lead_exposure_score: 0.0
+  longitude: -74.682874
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-13 04:04:26.001000
+  registration: N534JB
+  registration_country: United States
+  source: adsbhub
+  squawk: '0721'
+  timestamp: *id004
+  typecode: A320
+  vertical_rate_fpm: 0
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 215
+    noise_profile: 2
+    notes: Boeing 737-900, United/Alaska/Delta
+    typical_cruise_ft: 41000
+  altitude_ft: 4575
+  baro_altitude_ft: 4575
+  callsign: UAL2029
+  distance_nm: 11.645
+  estimated_db: 43.0
+  ground_speed_kts: 259.9
+  heading_deg: 30.02
+  icao24: a46d4f
+  latitude: 40.483735
+  lead_exposure_score: 0.0
+  longitude: -74.627006
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-13 04:04:26.001000
+  registration: N38459
+  registration_country: United States
+  source: adsbhub
+  squawk: '6063'
+  timestamp: *id005
+  typecode: B739
+  vertical_rate_fpm: 0
+- aircraft_type:
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 35000
+  baro_altitude_ft: 35000
+  callsign: DAL2584
+  distance_nm: 11.257
+  estimated_db: 32.3
+  ground_speed_kts: 463.8
+  heading_deg: 12.96
+  icao24: a3df1e
+  latitude: 40.375687
+  lead_exposure_score: 0.0
+  longitude: -74.548603
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id006 2026-12-13 04:04:26.001000
+  registration: N349DX
+  registration_country: United States
+  source: adsbhub
+  squawk: '3155'
+  timestamp: *id006
+  typecode: A321
+  vertical_rate_fpm: 0
+- aircraft_type: *id003
+  altitude_ft: 35025
+  baro_altitude_ft: 35025
+  callsign: DAL2064
+  distance_nm: 15.636
+  estimated_db: 39.9
+  ground_speed_kts: 503.7
+  heading_deg: 56.09
+  icao24: a403c6
+  latitude: 40.174674
+  lead_exposure_score: 0.0
+  longitude: -74.518641
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id007 2026-12-13 04:04:26.001000
+  registration: N358NW
+  registration_country: United States
+  source: adsbhub
+  squawk: '2512'
+  timestamp: *id007
+  typecode: A320
+  vertical_rate_fpm: -64
