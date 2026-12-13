@@ -1,0 +1,80 @@
+- aircraft_type:
+    category: military-transport
+    engine_count: 4
+    engine_type: turbofan
+    max_seats: 0
+    noise_profile: 5
+    notes: Boeing C-17 Globemaster, Joint Base McGuire-Dix-Lakehurst nearby
+    typical_cruise_ft: 28000
+  altitude_ft: 19300
+  baro_altitude_ft: 19300
+  callsign: FAMUS13
+  distance_nm: 15.954
+  estimated_db: 50.1
+  ground_speed_kts: 379.0
+  heading_deg: 223.0
+  icao24: ae07f7
+  latitude: 40.301123
+  lead_exposure_score: 0.0
+  longitude: -75.135594
+  on_ground: false
+  position_source: MLAT
+  query_timestamp: &id001 2026-12-13 05:03:49.504000
+  registration: 97-0045
+  registration_country: United States
+  source: adsbhub
+  squawk: '3371'
+  timestamp: *id001
+  typecode: C17
+  vertical_rate_fpm: 1665
+- aircraft_type: &id003
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 27800
+  baro_altitude_ft: 27800
+  callsign: N987CJ
+  distance_nm: 16.562
+  estimated_db: 29.6
+  ground_speed_kts: 263.3
+  heading_deg: 237.88
+  icao24: adc560
+  latitude: 40.416504
+  lead_exposure_score: 0.0
+  longitude: -75.135254
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-13 05:03:49.504000
+  registration: N987CJ
+  registration_country: United States
+  source: adsbhub
+  squawk: '1611'
+  timestamp: *id002
+  typecode: C550
+  vertical_rate_fpm: 960
+- aircraft_type: *id003
+  altitude_ft: 36000
+  baro_altitude_ft: 36000
+  callsign: SCX8727
+  distance_nm: 12.241
+  estimated_db: 31.7
+  ground_speed_kts: 393.2
+  heading_deg: 229.95
+  icao24: abbb92
+  latitude: 40.535889
+  lead_exposure_score: 0.0
+  longitude: -74.753723
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-13 05:03:49.504000
+  registration: N855SY
+  registration_country: United States
+  source: adsbhub
+  squawk: '3450'
+  timestamp: *id004
+  typecode: ''
+  vertical_rate_fpm: 0
