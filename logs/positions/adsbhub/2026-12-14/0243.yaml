@@ -1,0 +1,110 @@
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 200
+    noise_profile: 1
+    notes: Boeing 737 MAX 8, quieter CFM LEAP engines. Allegiant at KTTN.
+    typical_cruise_ft: 41000
+  altitude_ft: 25875
+  baro_altitude_ft: 25875
+  callsign: SWA956
+  distance_nm: 11.986
+  estimated_db: 42.2
+  ground_speed_kts: 392.3
+  heading_deg: 237.81
+  icao24: ac0843
+  latitude: 40.501983
+  lead_exposure_score: 0.0
+  longitude: -74.930628
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-14 02:43:34.003000
+  registration: N8745K
+  registration_country: United States
+  source: adsbhub
+  squawk: '3423'
+  timestamp: *id001
+  typecode: B38M
+  vertical_rate_fpm: -960
+- aircraft_type: &id003
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 17025
+  baro_altitude_ft: 17025
+  callsign: RPA3460
+  distance_nm: 7.961
+  estimated_db: 35.8
+  ground_speed_kts: 286.8
+  heading_deg: 232.65
+  icao24: a9f87d
+  latitude: 40.462967
+  lead_exposure_score: 0.0
+  longitude: -74.752563
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-14 02:43:34.003000
+  registration: N741YX
+  registration_country: United States
+  source: adsbhub
+  squawk: '2744'
+  timestamp: *id002
+  typecode: E75L
+  vertical_rate_fpm: 1920
+- aircraft_type: *id003
+  altitude_ft: 10525
+  baro_altitude_ft: 10525
+  callsign: JBU62
+  distance_nm: 17.28
+  estimated_db: 29.6
+  ground_speed_kts: 359.7
+  heading_deg: 47.93
+  icao24: a3871e
+  latitude: 40.053452
+  lead_exposure_score: 0.0
+  longitude: -74.709717
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-14 02:43:34.003000
+  registration: N3261J
+  registration_country: United States
+  source: adsbhub
+  squawk: '1365'
+  timestamp: *id004
+  typecode: BCS3
+  vertical_rate_fpm: -1567
+- aircraft_type:
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: "Cessna Skyhawk \u2014 most common aircraft in US. The primary source of\
+      \ pattern noise at 39N and KTTN. Audible for 3-5 min per pass at 1500ft AGL."
+    typical_cruise_ft: 8000
+  altitude_ft: 1875
+  baro_altitude_ft: 1875
+  callsign: N769FG
+  distance_nm: 6.588
+  estimated_db: 39.9
+  ground_speed_kts: 72.7
+  heading_deg: 235.65
+  icao24: aa637b
+  latitude: 40.384765
+  lead_exposure_score: 0.01
+  longitude: -74.661088
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-14 02:43:34.003000
+  registration: N769FG
+  registration_country: United States
+  source: adsbhub
+  squawk: '4265'
+  timestamp: *id005
+  typecode: C172
+  vertical_rate_fpm: -704
