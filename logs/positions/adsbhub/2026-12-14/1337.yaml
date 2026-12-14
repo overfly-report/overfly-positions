@@ -1,0 +1,657 @@
+- aircraft_type: &id004
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 21750
+  baro_altitude_ft: 21750
+  callsign: DAL364
+  distance_nm: 19.355
+  estimated_db: 28.4
+  ground_speed_kts: 414.2
+  heading_deg: 230.58
+  icao24: a0669d
+  latitude: 40.466446
+  lead_exposure_score: 0.0
+  longitude: -75.17572
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-14 13:37:08.001000
+  registration: N125DN
+  registration_country: United States
+  source: adsbhub
+  squawk: '1173'
+  timestamp: *id001
+  typecode: A321
+  vertical_rate_fpm: 1280
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 186
+    noise_profile: 2
+    notes: Airbus A320 family, Spirit Airlines (NKS) overflies Pennington
+    typical_cruise_ft: 37000
+  altitude_ft: 28000
+  baro_altitude_ft: 28000
+  callsign: JBU769
+  distance_nm: 16.596
+  estimated_db: 39.6
+  ground_speed_kts: 399.8
+  heading_deg: 227.13
+  icao24: a790b3
+  latitude: 40.294098
+  lead_exposure_score: 0.0
+  longitude: -75.148499
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-14 13:37:08.001000
+  registration: N587JB
+  registration_country: United States
+  source: adsbhub
+  squawk: '3570'
+  timestamp: *id002
+  typecode: A320
+  vertical_rate_fpm: 0
+- aircraft_type: &id006
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 220
+    noise_profile: 1
+    notes: Airbus A321neo
+    typical_cruise_ft: 39000
+  altitude_ft: 25975
+  baro_altitude_ft: 25975
+  callsign: AAL1975
+  distance_nm: 14.288
+  estimated_db: 40.8
+  ground_speed_kts: 377.1
+  heading_deg: 227.04
+  icao24: a58873
+  latitude: 40.327515
+  lead_exposure_score: 0.0
+  longitude: -75.101746
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id003 2026-12-14 13:37:08.001000
+  registration: N456AN
+  registration_country: United States
+  source: adsbhub
+  squawk: '7321'
+  timestamp: *id003
+  typecode: A21N
+  vertical_rate_fpm: 0
+- aircraft_type: *id004
+  altitude_ft: 11325
+  baro_altitude_ft: 11325
+  callsign: UAL1778
+  distance_nm: 19.637
+  estimated_db: 28.4
+  ground_speed_kts: 369.3
+  heading_deg: 43.24
+  icao24: a12b2d
+  latitude: 40.102707
+  lead_exposure_score: 0.0
+  longitude: -75.092163
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-14 13:37:08.001000
+  registration: N17454
+  registration_country: United States
+  source: adsbhub
+  squawk: '1636'
+  timestamp: *id005
+  typecode: B39M
+  vertical_rate_fpm: -1856
+- aircraft_type: *id006
+  altitude_ft: 34025
+  baro_altitude_ft: 34025
+  callsign: DAL1580
+  distance_nm: 11.783
+  estimated_db: 42.0
+  ground_speed_kts: 346.0
+  heading_deg: 227.23
+  icao24: a69bcd
+  latitude: 40.369868
+  lead_exposure_score: 0.0
+  longitude: -75.042738
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id007 2026-12-14 13:37:08.001000
+  registration: N525DA
+  registration_country: United States
+  source: adsbhub
+  squawk: '7324'
+  timestamp: *id007
+  typecode: A21N
+  vertical_rate_fpm: 0
+- aircraft_type: &id023
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: "Cessna Skyhawk \u2014 most common aircraft in US. The primary source of\
+      \ pattern noise at 39N and KTTN. Audible for 3-5 min per pass at 1500ft AGL."
+    typical_cruise_ft: 8000
+  altitude_ft: 400
+  baro_altitude_ft: 400
+  callsign: N733HH
+  distance_nm: 18.494
+  estimated_db: 31.0
+  ground_speed_kts: 55.8
+  heading_deg: 143.75
+  icao24: a9d6e7
+  latitude: 40.074215
+  lead_exposure_score: 0.0
+  longitude: -75.005597
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id008 2026-12-14 13:37:08.001000
+  registration: N733HH
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id008
+  typecode: C172
+  vertical_rate_fpm: null
+- aircraft_type:
+    category: business-jet-large
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 14
+    noise_profile: 2
+    notes: Bombardier Challenger 300/350, very common at KTTN
+    typical_cruise_ft: 45000
+  altitude_ft: 6825
+  baro_altitude_ft: 6825
+  callsign: N607GJ
+  distance_nm: 10.421
+  estimated_db: 24.9
+  ground_speed_kts: 302.9
+  heading_deg: 47.14
+  icao24: a7e1df
+  latitude: 40.400208
+  lead_exposure_score: 0.0
+  longitude: -75.0
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id009 2026-12-14 13:37:08.001000
+  registration: N607GJ
+  registration_country: United States
+  source: adsbhub
+  squawk: '1460'
+  timestamp: *id009
+  typecode: CL30
+  vertical_rate_fpm: -1542
+- aircraft_type:
+    category: business-jet-medium
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 10
+    noise_profile: 2
+    notes: Embraer Phenom 300, very popular light-medium jet
+    typical_cruise_ft: 45000
+  altitude_ft: 9050
+  baro_altitude_ft: 9050
+  callsign: EJA322
+  distance_nm: 17.218
+  estimated_db: 21.6
+  ground_speed_kts: 247.9
+  heading_deg: 230.4
+  icao24: a3772d
+  latitude: 40.05592
+  lead_exposure_score: 0.0
+  longitude: -74.879317
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id010 2026-12-14 13:37:08.001000
+  registration: N322QS
+  registration_country: United States
+  source: adsbhub
+  squawk: '7170'
+  timestamp: *id010
+  typecode: E55P
+  vertical_rate_fpm: 1472
+- aircraft_type: &id021
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: Piper Archer (Cherokee 180). Very common at 39N/KTTN flight schools.
+    typical_cruise_ft: 7000
+  altitude_ft: 2350
+  baro_altitude_ft: 2350
+  callsign: N783LA
+  distance_nm: 14.522
+  estimated_db: 33.1
+  ground_speed_kts: 105.9
+  heading_deg: 82.41
+  icao24: aa9ca6
+  latitude: 40.095291
+  lead_exposure_score: 0.0
+  longitude: -74.838013
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id011 2026-12-14 13:37:08.001000
+  registration: N783LA
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id011
+  typecode: P28A
+  vertical_rate_fpm: 384
+- aircraft_type: *id004
+  altitude_ft: 19850
+  baro_altitude_ft: 19850
+  callsign: JBU289
+  distance_nm: 9.485
+  estimated_db: 34.3
+  ground_speed_kts: 388.2
+  heading_deg: 263.94
+  icao24: ada5ee
+  latitude: 40.177328
+  lead_exposure_score: 0.0
+  longitude: -74.815646
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id012 2026-12-14 13:37:08.001000
+  registration: N979JT
+  registration_country: United States
+  source: adsbhub
+  squawk: '3362'
+  timestamp: *id012
+  typecode: A321
+  vertical_rate_fpm: 1536
+- aircraft_type:
+    category: business-jet-medium
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 10
+    noise_profile: 2
+    notes: Gulfstream G280
+    typical_cruise_ft: 45000
+  altitude_ft: 0
+  baro_altitude_ft: 0
+  callsign: N347NA
+  distance_nm: 3.26
+  estimated_db: null
+  ground_speed_kts: 132.3
+  heading_deg: 227.14
+  icao24: a3d87c
+  latitude: 40.281281
+  lead_exposure_score: 0.0
+  longitude: -74.805725
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id013 2026-12-14 13:37:08.001000
+  registration: N347NA
+  registration_country: United States
+  source: adsbhub
+  squawk: '5620'
+  timestamp: *id013
+  typecode: G280
+  vertical_rate_fpm: null
+- aircraft_type: *id004
+  altitude_ft: 34100
+  baro_altitude_ft: 34100
+  callsign: DAL1020
+  distance_nm: 15.853
+  estimated_db: 29.8
+  ground_speed_kts: 517.3
+  heading_deg: 56.43
+  icao24: a05b7e
+  latitude: 40.071654
+  lead_exposure_score: 0.0
+  longitude: -74.753286
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id014 2026-12-14 13:37:08.001000
+  registration: N122DU
+  registration_country: United States
+  source: adsbhub
+  squawk: '2127'
+  timestamp: *id014
+  typecode: BCS1
+  vertical_rate_fpm: 1056
+- aircraft_type: &id028
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 189
+    noise_profile: 2
+    notes: Boeing 737-800, Southwest/United
+    typical_cruise_ft: 37000
+  altitude_ft: 32000
+  baro_altitude_ft: 32000
+  callsign: AAL1259
+  distance_nm: 14.607
+  estimated_db: 40.5
+  ground_speed_kts: 365.0
+  heading_deg: 226.78
+  icao24: acffb7
+  latitude: 40.575443
+  lead_exposure_score: 0.0
+  longitude: -74.7526
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id015 2026-12-14 13:37:08.001000
+  registration: N937AN
+  registration_country: United States
+  source: adsbhub
+  squawk: '1323'
+  timestamp: *id015
+  typecode: B738
+  vertical_rate_fpm: 0
+- aircraft_type: *id004
+  altitude_ft: 5750
+  baro_altitude_ft: 5750
+  callsign: DAL2325
+  distance_nm: 3.956
+  estimated_db: 42.1
+  ground_speed_kts: 288.1
+  heading_deg: 71.38
+  icao24: a34119
+  latitude: 40.361389
+  lead_exposure_score: 0.0
+  longitude: -74.710205
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id016 2026-12-14 13:37:08.001000
+  registration: N309DN
+  registration_country: United States
+  source: adsbhub
+  squawk: '3130'
+  timestamp: *id016
+  typecode: A321
+  vertical_rate_fpm: -320
+- aircraft_type: *id004
+  altitude_ft: -75
+  baro_altitude_ft: -75
+  callsign: N530DG
+  distance_nm: 13.604
+  estimated_db: 31.7
+  ground_speed_kts: 2.3
+  heading_deg: 63.43
+  icao24: a6b0bf
+  latitude: 40.116019
+  lead_exposure_score: 0.0
+  longitude: -74.708966
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id017 2026-12-14 13:37:08.001000
+  registration: N530DG
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id017
+  typecode: H500
+  vertical_rate_fpm: null
+- aircraft_type: *id004
+  altitude_ft: 14600
+  baro_altitude_ft: 14600
+  callsign: RPA3439
+  distance_nm: 13.648
+  estimated_db: 31.5
+  ground_speed_kts: 328.8
+  heading_deg: 240.08
+  icao24: a9d4b5
+  latitude: 40.546555
+  lead_exposure_score: 0.0
+  longitude: -74.683716
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id018 2026-12-14 13:37:08.001000
+  registration: N732YX
+  registration_country: United States
+  source: adsbhub
+  squawk: '1142'
+  timestamp: *id018
+  typecode: E75L
+  vertical_rate_fpm: 2048
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 149
+    noise_profile: 2
+    notes: Boeing 737-700
+    typical_cruise_ft: 35000
+  altitude_ft: 9725
+  baro_altitude_ft: 9725
+  callsign: SWA168
+  distance_nm: 9.665
+  estimated_db: 44.5
+  ground_speed_kts: 310.1
+  heading_deg: 111.77
+  icao24: a5ce40
+  latitude: 40.466858
+  lead_exposure_score: 0.0
+  longitude: -74.669678
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id019 2026-12-14 13:37:08.001000
+  registration: N473WN
+  registration_country: United States
+  source: adsbhub
+  squawk: '1654'
+  timestamp: *id019
+  typecode: B737
+  vertical_rate_fpm: 64
+- aircraft_type:
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 2
+    noise_profile: 4
+    notes: Cessna 150/152 trainer, very common at flight schools
+    typical_cruise_ft: 5000
+  altitude_ft: 1300
+  baro_altitude_ft: 1300
+  callsign: N11546
+  distance_nm: 6.421
+  estimated_db: 40.2
+  ground_speed_kts: 48.9
+  heading_deg: 139.14
+  icao24: a041c9
+  latitude: 40.374616
+  lead_exposure_score: 0.01
+  longitude: -74.658904
+  on_ground: false
+  position_source: ADS-R
+  query_timestamp: &id020 2026-12-14 13:37:08.001000
+  registration: N11546
+  registration_country: United States
+  source: adsbhub
+  squawk: null
+  timestamp: *id020
+  typecode: C150
+  vertical_rate_fpm: null
+- aircraft_type: *id021
+  altitude_ft: 500
+  baro_altitude_ft: 500
+  callsign: N8285B
+  distance_nm: 9.858
+  estimated_db: 36.4
+  ground_speed_kts: 63.6
+  heading_deg: 192.72
+  icao24: ab519c
+  latitude: 40.227139
+  lead_exposure_score: 0.01
+  longitude: -74.625383
+  on_ground: false
+  position_source: ADS-R
+  query_timestamp: &id022 2026-12-14 13:37:08.001000
+  registration: N8285B
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id022
+  typecode: P28A
+  vertical_rate_fpm: -1088
+- aircraft_type: *id023
+  altitude_ft: 200
+  baro_altitude_ft: 200
+  callsign: N734UQ
+  distance_nm: 14.567
+  estimated_db: 33.1
+  ground_speed_kts: 83.6
+  heading_deg: 53.27
+  icao24: a9dbb8
+  latitude: 40.526459
+  lead_exposure_score: 0.0
+  longitude: -74.594849
+  on_ground: false
+  position_source: ADS-R
+  query_timestamp: &id024 2026-12-14 13:37:08.001000
+  registration: N734UQ
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id024
+  typecode: C172
+  vertical_rate_fpm: 1024
+- aircraft_type: *id023
+  altitude_ft: 2275
+  baro_altitude_ft: 2275
+  callsign: N569FG
+  distance_nm: 13.877
+  estimated_db: 33.5
+  ground_speed_kts: 81.9
+  heading_deg: 113.75
+  icao24: a748dd
+  latitude: 40.167505
+  lead_exposure_score: 0.0
+  longitude: -74.578753
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id025 2026-12-14 13:37:08.001000
+  registration: N569FG
+  registration_country: United States
+  source: adsbhub
+  squawk: '0437'
+  timestamp: *id025
+  typecode: C172
+  vertical_rate_fpm: 0
+- aircraft_type: *id004
+  altitude_ft: 5750
+  baro_altitude_ft: 5750
+  callsign: UAL240
+  distance_nm: 16.696
+  estimated_db: 29.9
+  ground_speed_kts: 311.0
+  heading_deg: 359.63
+  icao24: aa7f28
+  latitude: 40.557473
+  lead_exposure_score: 0.0
+  longitude: -74.571512
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id026 2026-12-14 13:37:08.001000
+  registration: N77585
+  registration_country: United States
+  source: adsbhub
+  squawk: '1441'
+  timestamp: *id026
+  typecode: B39M
+  vertical_rate_fpm: 192
+- aircraft_type: &id030
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 200
+    noise_profile: 1
+    notes: Boeing 737 MAX 8, quieter CFM LEAP engines. Allegiant at KTTN.
+    typical_cruise_ft: 41000
+  altitude_ft: 9550
+  baro_altitude_ft: 9550
+  callsign: SWA603
+  distance_nm: 14.89
+  estimated_db: 40.8
+  ground_speed_kts: 324.2
+  heading_deg: 47.75
+  icao24: ac3030
+  latitude: 40.15416
+  lead_exposure_score: 0.0
+  longitude: -74.565063
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id027 2026-12-14 13:37:08.001000
+  registration: N8848Q
+  registration_country: United States
+  source: adsbhub
+  squawk: '7017'
+  timestamp: *id027
+  typecode: B38M
+  vertical_rate_fpm: -1024
+- aircraft_type: *id028
+  altitude_ft: 17025
+  baro_altitude_ft: 17025
+  callsign: DAL2018
+  distance_nm: 15.362
+  estimated_db: 40.4
+  ground_speed_kts: 386.4
+  heading_deg: 254.85
+  icao24: a466c7
+  latitude: 40.205445
+  lead_exposure_score: 0.0
+  longitude: -74.498541
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id029 2026-12-14 13:37:08.001000
+  registration: N383DN
+  registration_country: United States
+  source: adsbhub
+  squawk: '2671'
+  timestamp: *id029
+  typecode: B738
+  vertical_rate_fpm: 2112
+- aircraft_type: *id030
+  altitude_ft: 5750
+  baro_altitude_ft: 5750
+  callsign: DWI2310
+  distance_nm: 17.652
+  estimated_db: 39.4
+  ground_speed_kts: 288.7
+  heading_deg: 317.25
+  icao24: 0c43b9
+  latitude: 40.176769
+  lead_exposure_score: 0.0
+  longitude: -74.462898
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id031 2026-12-14 13:37:08.001000
+  registration: HI1142
+  registration_country: Unknown
+  source: adsbhub
+  squawk: '4141'
+  timestamp: *id031
+  typecode: B38M
+  vertical_rate_fpm: 0
+- aircraft_type: *id004
+  altitude_ft: 8525
+  baro_altitude_ft: 8525
+  callsign: JBU472
+  distance_nm: 17.839
+  estimated_db: 29.3
+  ground_speed_kts: 309.6
+  heading_deg: 39.76
+  icao24: a34d52
+  latitude: 40.286865
+  lead_exposure_score: 0.0
+  longitude: -74.403442
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id032 2026-12-14 13:37:08.001000
+  registration: N3113J
+  registration_country: United States
+  source: adsbhub
+  squawk: '3712'
+  timestamp: *id032
+  typecode: BCS3
+  vertical_rate_fpm: -1510
