@@ -1,0 +1,80 @@
+- aircraft_type: &id003
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 9500
+  baro_altitude_ft: 9500
+  callsign: AAL2794
+  distance_nm: 9.843
+  estimated_db: 34.4
+  ground_speed_kts: 342.4
+  heading_deg: 43.34
+  icao24: a0cc06
+  latitude: 40.222137
+  lead_exposure_score: 0.0
+  longitude: -74.946289
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-15 06:06:24.500000
+  registration: N150UW
+  registration_country: United States
+  source: adsbhub
+  squawk: '2551'
+  timestamp: *id001
+  typecode: A321
+  vertical_rate_fpm: -1216
+- aircraft_type:
+    category: turboprop-single
+    engine_count: 1
+    engine_type: turboprop
+    max_seats: 9
+    noise_profile: 3
+    notes: Pilatus PC-12, extremely versatile turboprop. Very common at KTTN.
+    typical_cruise_ft: 30000
+  altitude_ft: 14350
+  baro_altitude_ft: 14350
+  callsign: SKQ51
+  distance_nm: 13.928
+  estimated_db: 29.3
+  ground_speed_kts: 207.5
+  heading_deg: 221.68
+  icao24: a8f75b
+  latitude: 40.565573
+  lead_exposure_score: 0.0
+  longitude: -74.799978
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-15 06:06:24.500000
+  registration: N677ST
+  registration_country: United States
+  source: adsbhub
+  squawk: '1656'
+  timestamp: *id002
+  typecode: PC12
+  vertical_rate_fpm: -64
+- aircraft_type: *id003
+  altitude_ft: 5350
+  baro_altitude_ft: 5350
+  callsign: UAL2653
+  distance_nm: 17.808
+  estimated_db: 29.3
+  ground_speed_kts: 294.8
+  heading_deg: 11.35
+  icao24: a2b89e
+  latitude: 40.601698
+  lead_exposure_score: 0.0
+  longitude: -74.621575
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-15 06:06:24.500000
+  registration: N27463
+  registration_country: United States
+  source: adsbhub
+  squawk: '1545'
+  timestamp: *id004
+  typecode: ''
+  vertical_rate_fpm: 0
