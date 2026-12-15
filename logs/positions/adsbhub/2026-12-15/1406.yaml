@@ -1,0 +1,130 @@
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 220
+    noise_profile: 1
+    notes: Airbus A321neo
+    typical_cruise_ft: 39000
+  altitude_ft: 24500
+  baro_altitude_ft: 24500
+  callsign: JBU939
+  distance_nm: 17.855
+  estimated_db: 39.1
+  ground_speed_kts: 320.9
+  heading_deg: 263.74
+  icao24: a1a458
+  latitude: 40.153912
+  lead_exposure_score: 0.0
+  longitude: -75.099543
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-15 14:06:03.501000
+  registration: N2048J
+  registration_country: United States
+  source: adsbhub
+  squawk: '3025'
+  timestamp: *id001
+  typecode: A21N
+  vertical_rate_fpm: 960
+- aircraft_type: &id003
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 5425
+  baro_altitude_ft: 5425
+  callsign: N231CE
+  distance_nm: 9.665
+  estimated_db: 34.6
+  ground_speed_kts: 301.4
+  heading_deg: 47.15
+  icao24: a20c6e
+  latitude: 40.47056
+  lead_exposure_score: 0.0
+  longitude: -74.900853
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-15 14:06:03.501000
+  registration: N231CE
+  registration_country: United States
+  source: adsbhub
+  squawk: '1436'
+  timestamp: *id002
+  typecode: GLF5
+  vertical_rate_fpm: -1472
+- aircraft_type: *id003
+  altitude_ft: null
+  callsign: N571HH
+  distance_nm: 19.246
+  estimated_db: null
+  ground_speed_kts: 56.3
+  heading_deg: 186.12
+  icao24: a752d7
+  latitude: 40.01358
+  lead_exposure_score: 0.0
+  longitude: -74.782532
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-15 14:06:03.501000
+  registration: N571HH
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id004
+  typecode: H500
+  vertical_rate_fpm: null
+- aircraft_type:
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 3
+    notes: Cirrus SR20, modern composite airframe, slightly quieter than Cessna
+    typical_cruise_ft: 10000
+  altitude_ft: 4325
+  baro_altitude_ft: 4325
+  callsign: N88SM
+  distance_nm: 9.921
+  estimated_db: 36.4
+  ground_speed_kts: 121.5
+  heading_deg: 279.0
+  icao24: ac1d18
+  latitude: 40.219574
+  lead_exposure_score: 0.0
+  longitude: -74.632568
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-15 14:06:03.501000
+  registration: N88SM
+  registration_country: United States
+  source: adsbhub
+  squawk: '4216'
+  timestamp: *id005
+  typecode: SR20
+  vertical_rate_fpm: 64
+- aircraft_type: *id003
+  altitude_ft: 10000
+  baro_altitude_ft: 10000
+  callsign: ASH4032
+  distance_nm: 15.102
+  estimated_db: 30.7
+  ground_speed_kts: 354.7
+  heading_deg: 47.86
+  icao24: ac2c23
+  latitude: 40.123718
+  lead_exposure_score: 0.0
+  longitude: -74.608643
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id006 2026-12-15 14:06:03.501000
+  registration: N88359
+  registration_country: United States
+  source: adsbhub
+  squawk: '2467'
+  timestamp: *id006
+  typecode: E75L
+  vertical_rate_fpm: -128
