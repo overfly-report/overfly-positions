@@ -1,0 +1,81 @@
+- aircraft_type: &id003
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 40000
+  baro_altitude_ft: 40000
+  callsign: LRT424
+  distance_nm: 16.113
+  estimated_db: 29.5
+  ground_speed_kts: 423.7
+  heading_deg: 266.62
+  icao24: a50ae0
+  latitude: 40.27937
+  lead_exposure_score: 0.0
+  longitude: -75.134312
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-20 11:17:11.500000
+  registration: N424EA
+  registration_country: United States
+  source: adsbhub
+  squawk: '1621'
+  timestamp: *id001
+  typecode: GLF5
+  vertical_rate_fpm: -64
+- aircraft_type:
+    category: helicopter-heavy
+    engine_count: 2
+    engine_type: turboshaft
+    max_seats: 16
+    noise_profile: 3
+    notes: AgustaWestland AW139. Spotted over Pennington 2026-03-27. Often used for
+      EMS, police, or VIP transport.
+    typical_cruise_ft: 10000
+  altitude_ft: 1650
+  baro_altitude_ft: 1650
+  callsign: N6FN
+  distance_nm: 14.488
+  estimated_db: 39.1
+  ground_speed_kts: 147.3
+  heading_deg: 66.39
+  icao24: a7c317
+  latitude: 40.109482
+  lead_exposure_score: 0.0
+  longitude: -74.904236
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-20 11:17:11.500000
+  registration: N6FN
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id002
+  typecode: A139
+  vertical_rate_fpm: 512
+- aircraft_type: *id003
+  altitude_ft: 2400
+  baro_altitude_ft: 2400
+  callsign: N600DX
+  distance_nm: 7.487
+  estimated_db: 36.8
+  ground_speed_kts: 162.1
+  heading_deg: 47.25
+  icao24: a7c7a0
+  latitude: 40.21843
+  lead_exposure_score: 0.0
+  longitude: -74.727905
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-20 11:17:11.500000
+  registration: N600DX
+  registration_country: United States
+  source: adsbhub
+  squawk: '3101'
+  timestamp: *id004
+  typecode: GA6C
+  vertical_rate_fpm: -192
