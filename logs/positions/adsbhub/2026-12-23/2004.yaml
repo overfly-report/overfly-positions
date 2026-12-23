@@ -1,0 +1,329 @@
+- aircraft_type:
+    category: business-jet-medium
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 12
+    noise_profile: 2
+    notes: Cessna Citation Sovereign
+    typical_cruise_ft: 45000
+  altitude_ft: 9275
+  baro_altitude_ft: 9275
+  callsign: EJA376
+  distance_nm: 15.535
+  estimated_db: 22.4
+  ground_speed_kts: 323.1
+  heading_deg: 35.81
+  icao24: a44b84
+  latitude: 40.304369
+  lead_exposure_score: 0.0
+  longitude: -75.126884
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-23 20:04:45.001000
+  registration: N376QS
+  registration_country: United States
+  source: adsbhub
+  squawk: '3332'
+  timestamp: *id001
+  typecode: C680
+  vertical_rate_fpm: -1856
+- aircraft_type:
+    category: business-jet-large
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 10
+    noise_profile: 2
+    notes: Dassault Falcon 2000
+    typical_cruise_ft: 47000
+  altitude_ft: 3000
+  baro_altitude_ft: 3000
+  callsign: N321AP
+  distance_nm: 16.915
+  estimated_db: 20.8
+  ground_speed_kts: 239.5
+  heading_deg: 347.7
+  icao24: a37215
+  latitude: 40.09628
+  lead_exposure_score: 0.0
+  longitude: -74.986871
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-23 20:04:45.001000
+  registration: N321AP
+  registration_country: United States
+  source: adsbhub
+  squawk: '0667'
+  timestamp: *id002
+  typecode: F2TH
+  vertical_rate_fpm: -1856
+- aircraft_type: &id012
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 189
+    noise_profile: 2
+    notes: Boeing 737-800, Southwest/United
+    typical_cruise_ft: 37000
+  altitude_ft: 16300
+  baro_altitude_ft: 16300
+  callsign: DAL2401
+  distance_nm: 15.518
+  estimated_db: 40.4
+  ground_speed_kts: 378.7
+  heading_deg: 261.96
+  icao24: a48e3a
+  latitude: 40.570601
+  lead_exposure_score: 0.0
+  longitude: -74.925197
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id003 2026-12-23 20:04:45.001000
+  registration: N393DA
+  registration_country: United States
+  source: adsbhub
+  squawk: '2631'
+  timestamp: *id003
+  typecode: B738
+  vertical_rate_fpm: 2368
+- aircraft_type:
+    category: helicopter-medium
+    engine_count: 1
+    engine_type: turboshaft
+    max_seats: 5
+    noise_profile: 3
+    notes: Bell 206 JetRanger. NJ State Police uses this. The N4NJ spotted repeatedly
+      at KTTN/N51/N87 is the NJ State Police helicopter.
+    typical_cruise_ft: 8000
+  altitude_ft: 0
+  baro_altitude_ft: 0
+  callsign: N2NJ
+  distance_nm: 3.833
+  estimated_db: null
+  ground_speed_kts: 0.3
+  heading_deg: 213.75
+  icao24: a18e86
+  latitude: 40.272469
+  lead_exposure_score: 0.0
+  longitude: -74.811005
+  on_ground: true
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-23 20:04:45.001000
+  registration: N2NJ
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id004
+  typecode: B06
+  vertical_rate_fpm: null
+- aircraft_type: &id008
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 32300
+  baro_altitude_ft: 32300
+  callsign: ETD6HZ
+  distance_nm: 16.634
+  estimated_db: 29.5
+  ground_speed_kts: 554.6
+  heading_deg: 54.76
+  icao24: 8966c7
+  latitude: 40.058061
+  lead_exposure_score: 0.0
+  longitude: -74.761401
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-23 20:04:45.001000
+  registration: A6-BNK
+  registration_country: Unknown
+  source: adsbhub
+  squawk: '7023'
+  timestamp: *id005
+  typecode: B789
+  vertical_rate_fpm: 1129
+- aircraft_type:
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: Piper Archer (Cherokee 180). Very common at 39N/KTTN flight schools.
+    typical_cruise_ft: 7000
+  altitude_ft: 875
+  baro_altitude_ft: 875
+  callsign: N54466
+  distance_nm: 19.378
+  estimated_db: 30.6
+  ground_speed_kts: 106.0
+  heading_deg: 285.87
+  icao24: a6ea11
+  latitude: 40.641861
+  lead_exposure_score: 0.0
+  longitude: -74.662781
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id006 2026-12-23 20:04:45.001000
+  registration: N54466
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id006
+  typecode: P28A
+  vertical_rate_fpm: null
+- aircraft_type:
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: "Cessna Skyhawk \u2014 most common aircraft in US. The primary source of\
+      \ pattern noise at 39N and KTTN. Audible for 3-5 min per pass at 1500ft AGL."
+    typical_cruise_ft: 8000
+  altitude_ft: 1125
+  baro_altitude_ft: 1125
+  callsign: N13905
+  distance_nm: 13.039
+  estimated_db: 34.0
+  ground_speed_kts: 50.0
+  heading_deg: 216.87
+  icao24: a09f16
+  latitude: 40.509944
+  lead_exposure_score: 0.0
+  longitude: -74.621762
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id007 2026-12-23 20:04:45.001000
+  registration: N13905
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id007
+  typecode: C172
+  vertical_rate_fpm: 1103
+- aircraft_type: *id008
+  altitude_ft: 5750
+  baro_altitude_ft: 5750
+  callsign: UAL727
+  distance_nm: 15.961
+  estimated_db: 30.3
+  ground_speed_kts: 307.0
+  heading_deg: 359.63
+  icao24: a2bbcc
+  latitude: 40.547418
+  lead_exposure_score: 0.0
+  longitude: -74.580688
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id009 2026-12-23 20:04:45.001000
+  registration: N27526
+  registration_country: United States
+  source: adsbhub
+  squawk: '7643'
+  timestamp: *id009
+  typecode: B39M
+  vertical_rate_fpm: 0
+- aircraft_type:
+    category: helicopter-light
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: Robinson R44, very common light helicopter
+    typical_cruise_ft: 5000
+  altitude_ft: 1300
+  baro_altitude_ft: 1300
+  callsign: N334VG
+  distance_nm: 9.699
+  estimated_db: 46.6
+  ground_speed_kts: 9.0
+  heading_deg: 116.57
+  icao24: a3a68d
+  latitude: 40.362717
+  lead_exposure_score: 0.0
+  longitude: -74.579956
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id010 2026-12-23 20:04:45.001000
+  registration: N334VG
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id010
+  typecode: R44
+  vertical_rate_fpm: -301
+- aircraft_type: *id008
+  altitude_ft: 18000
+  baro_altitude_ft: 18000
+  callsign: RPA5750
+  distance_nm: 12.674
+  estimated_db: 32.0
+  ground_speed_kts: 360.8
+  heading_deg: 264.27
+  icao24: a1e1d8
+  latitude: 40.195908
+  lead_exposure_score: 0.0
+  longitude: -74.579468
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id011 2026-12-23 20:04:45.001000
+  registration: N220JQ
+  registration_country: United States
+  source: adsbhub
+  squawk: '1754'
+  timestamp: *id011
+  typecode: E75L
+  vertical_rate_fpm: -64
+- aircraft_type: *id012
+  altitude_ft: 7750
+  baro_altitude_ft: 7750
+  callsign: UAL1332
+  distance_nm: 15.32
+  estimated_db: 40.6
+  ground_speed_kts: 295.4
+  heading_deg: 70.22
+  icao24: a0ad3e
+  latitude: 40.442963
+  lead_exposure_score: 0.0
+  longitude: -74.485474
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id013 2026-12-23 20:04:45.001000
+  registration: N14250
+  registration_country: United States
+  source: adsbhub
+  squawk: '6563'
+  timestamp: *id013
+  typecode: B738
+  vertical_rate_fpm: 0
+- aircraft_type:
+    category: business-jet-heavy
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 19
+    noise_profile: 2
+    notes: Bombardier Challenger 600/601/604/605
+    typical_cruise_ft: 41000
+  altitude_ft: 5775
+  baro_altitude_ft: 5775
+  callsign: EJA205
+  distance_nm: 19.659
+  estimated_db: 18.4
+  ground_speed_kts: 262.3
+  heading_deg: 272.62
+  icao24: a1a605
+  latitude: 40.133476
+  lead_exposure_score: 0.0
+  longitude: -74.449414
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id014 2026-12-23 20:04:45.001000
+  registration: N205QS
+  registration_country: United States
+  source: adsbhub
+  squawk: '7114'
+  timestamp: *id014
+  typecode: CL60
+  vertical_rate_fpm: 0
