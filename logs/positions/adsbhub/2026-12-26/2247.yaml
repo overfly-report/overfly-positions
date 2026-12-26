@@ -1,0 +1,248 @@
+- aircraft_type: &id007
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: Piper Archer (Cherokee 180). Very common at 39N/KTTN flight schools.
+    typical_cruise_ft: 7000
+  altitude_ft: 4100
+  baro_altitude_ft: 4100
+  callsign: N75232
+  distance_nm: 17.222
+  estimated_db: 31.6
+  ground_speed_kts: 84.2
+  heading_deg: 226.44
+  icao24: aa2453
+  latitude: 40.467767
+  lead_exposure_score: 0.0
+  longitude: -75.123014
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-26 22:47:55.001000
+  registration: N75232
+  registration_country: United States
+  source: adsbhub
+  squawk: '2040'
+  timestamp: *id001
+  typecode: P28A
+  vertical_rate_fpm: 0
+- aircraft_type: &id003
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 28575
+  baro_altitude_ft: 28575
+  callsign: EDV4726
+  distance_nm: 13.697
+  estimated_db: 31.1
+  ground_speed_kts: 358.1
+  heading_deg: 227.26
+  icao24: a305aa
+  latitude: 40.337002
+  lead_exposure_score: 0.0
+  longitude: -75.088931
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-26 22:47:55.001000
+  registration: N294PQ
+  registration_country: United States
+  source: adsbhub
+  squawk: '3075'
+  timestamp: *id002
+  typecode: CRJ9
+  vertical_rate_fpm: 1440
+- aircraft_type: *id003
+  altitude_ft: 2625
+  baro_altitude_ft: 2625
+  callsign: N3617G
+  distance_nm: 8.005
+  estimated_db: 36.2
+  ground_speed_kts: 172.5
+  heading_deg: 97.66
+  icao24: a41357
+  latitude: 40.392492
+  lead_exposure_score: 0.0
+  longitude: -74.946546
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-26 22:47:55.001000
+  registration: N3617G
+  registration_country: United States
+  source: adsbhub
+  squawk: '2020'
+  timestamp: *id004
+  typecode: RV8
+  vertical_rate_fpm: 0
+- aircraft_type:
+    category: turboprop-single
+    engine_count: 1
+    engine_type: turboprop
+    max_seats: 9
+    noise_profile: 3
+    notes: Pilatus PC-12, extremely versatile turboprop. Very common at KTTN.
+    typical_cruise_ft: 30000
+  altitude_ft: 20000
+  baro_altitude_ft: 20000
+  callsign: N43NG
+  distance_nm: 15.914
+  estimated_db: 28.1
+  ground_speed_kts: 214.2
+  heading_deg: 235.27
+  icao24: a521f8
+  latitude: 40.57901
+  lead_exposure_score: 0.0
+  longitude: -74.921326
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-26 22:47:55.001000
+  registration: N43NG
+  registration_country: United States
+  source: adsbhub
+  squawk: '4042'
+  timestamp: *id005
+  typecode: PC12
+  vertical_rate_fpm: 64
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 194
+    noise_profile: 1
+    notes: Airbus A320neo (new engine option), quieter than classic A320. Frontier/Allegiant
+      at KTTN.
+    typical_cruise_ft: 39000
+  altitude_ft: 0
+  baro_altitude_ft: 0
+  callsign: FFT1689
+  distance_nm: 3.703
+  estimated_db: null
+  ground_speed_kts: 0.0
+  heading_deg: null
+  icao24: a37db9
+  latitude: 40.276382
+  lead_exposure_score: 0.0
+  longitude: -74.817673
+  on_ground: true
+  position_source: ADS-B
+  query_timestamp: &id006 2026-12-26 22:47:55.001000
+  registration: N324FR
+  registration_country: United States
+  source: adsbhub
+  squawk: '3552'
+  timestamp: *id006
+  typecode: A20N
+  vertical_rate_fpm: null
+- aircraft_type: *id007
+  altitude_ft: 1225
+  baro_altitude_ft: 1225
+  callsign: N4333A
+  distance_nm: 11.101
+  estimated_db: 35.4
+  ground_speed_kts: 68.6
+  heading_deg: 239.32
+  icao24: a53105
+  latitude: 40.14935
+  lead_exposure_score: 0.0
+  longitude: -74.793174
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id008 2026-12-26 22:47:55.001000
+  registration: N4333A
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id008
+  typecode: P28A
+  vertical_rate_fpm: 150
+- aircraft_type:
+    category: business-jet-large
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 12
+    noise_profile: 2
+    notes: Cessna Citation X, one of fastest biz jets
+    typical_cruise_ft: 51000
+  altitude_ft: 17925
+  baro_altitude_ft: 17925
+  callsign: JTL75O
+  distance_nm: 14.694
+  estimated_db: 21.8
+  ground_speed_kts: 352.8
+  heading_deg: 200.23
+  icao24: aa1b22
+  latitude: 40.577677
+  lead_exposure_score: 0.0
+  longitude: -74.763086
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id009 2026-12-26 22:47:55.001000
+  registration: N750MF
+  registration_country: United States
+  source: adsbhub
+  squawk: '6657'
+  timestamp: *id009
+  typecode: C750
+  vertical_rate_fpm: 1536
+- aircraft_type:
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: Beechcraft Bonanza V-tail
+    typical_cruise_ft: 10000
+  altitude_ft: 2075
+  baro_altitude_ft: 2075
+  callsign: N3715Q
+  distance_nm: 15.835
+  estimated_db: 32.3
+  ground_speed_kts: 108.9
+  heading_deg: 193.27
+  icao24: a43a98
+  latitude: 40.086685
+  lead_exposure_score: 0.0
+  longitude: -74.669739
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id010 2026-12-26 22:47:55.001000
+  registration: N3715Q
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id010
+  typecode: BE35
+  vertical_rate_fpm: -1909
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 200
+    noise_profile: 1
+    notes: Boeing 737 MAX 8, quieter CFM LEAP engines. Allegiant at KTTN.
+    typical_cruise_ft: 41000
+  altitude_ft: 9650
+  baro_altitude_ft: 9650
+  callsign: UAL2107
+  distance_nm: 11.375
+  estimated_db: 43.1
+  ground_speed_kts: 385.2
+  heading_deg: 110.83
+  icao24: a2b196
+  latitude: 40.44072
+  lead_exposure_score: 0.0
+  longitude: -74.58313
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id011 2026-12-26 22:47:55.001000
+  registration: N27290
+  registration_country: United States
+  source: adsbhub
+  squawk: '6523'
+  timestamp: *id011
+  typecode: B38M
+  vertical_rate_fpm: 0
