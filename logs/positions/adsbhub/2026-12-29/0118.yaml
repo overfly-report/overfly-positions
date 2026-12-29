@@ -1,0 +1,189 @@
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 160
+    noise_profile: 2
+    notes: Airbus A319, Allegiant Air uses at KTTN (FLL/PIE routes)
+    typical_cruise_ft: 37000
+  altitude_ft: 29950
+  baro_altitude_ft: 29950
+  callsign: AAL2166
+  distance_nm: 12.986
+  estimated_db: 41.4
+  ground_speed_kts: 452.9
+  heading_deg: 227.15
+  icao24: a9854e
+  latitude: 40.34715
+  lead_exposure_score: 0.0
+  longitude: -75.073825
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-29 01:18:13.500000
+  registration: N712US
+  registration_country: United States
+  source: adsbhub
+  squawk: '1337'
+  timestamp: *id001
+  typecode: A319
+  vertical_rate_fpm: 128
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 215
+    noise_profile: 2
+    notes: Boeing 737-900, United/Alaska/Delta
+    typical_cruise_ft: 41000
+  altitude_ft: 9225
+  baro_altitude_ft: 9225
+  callsign: UAL1473
+  distance_nm: 7.212
+  estimated_db: 47.0
+  ground_speed_kts: 284.3
+  heading_deg: 44.14
+  icao24: a94b05
+  latitude: 40.254135
+  lead_exposure_score: 0.0
+  longitude: -74.906799
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-29 01:18:13.500000
+  registration: N69813
+  registration_country: United States
+  source: adsbhub
+  squawk: '1764'
+  timestamp: *id002
+  typecode: B739
+  vertical_rate_fpm: -1408
+- aircraft_type:
+    category: commercial-widebody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 396
+    noise_profile: 1
+    notes: Boeing 777-300ER, high altitude transit over NJ
+    typical_cruise_ft: 43000
+  altitude_ft: 35000
+  baro_altitude_ft: 35000
+  callsign: AFR4081
+  distance_nm: 18.526
+  estimated_db: 36.6
+  ground_speed_kts: 516.5
+  heading_deg: 69.25
+  icao24: 394a00
+  latitude: 40.026718
+  lead_exposure_score: 0.0
+  longitude: -74.757446
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id003 2026-12-29 01:18:13.500000
+  registration: F-GSQA
+  registration_country: France
+  source: adsbhub
+  squawk: '7063'
+  timestamp: *id003
+  typecode: B77W
+  vertical_rate_fpm: 128
+- aircraft_type: &id005
+    category: commercial-regional
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 76
+    noise_profile: 2
+    notes: Embraer 170
+    typical_cruise_ft: 37000
+  altitude_ft: 9450
+  baro_altitude_ft: 9450
+  callsign: RPA4472
+  distance_nm: 7.295
+  estimated_db: 41.9
+  ground_speed_kts: 206.2
+  heading_deg: 58.08
+  icao24: a860b7
+  latitude: 40.448867
+  lead_exposure_score: 0.0
+  longitude: -74.737368
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-29 01:18:13.500000
+  registration: N639RW
+  registration_country: United States
+  source: adsbhub
+  squawk: '2736'
+  timestamp: *id004
+  typecode: E170
+  vertical_rate_fpm: -192
+- aircraft_type: *id005
+  altitude_ft: 5050
+  baro_altitude_ft: 5050
+  callsign: RPA3645
+  distance_nm: 9.977
+  estimated_db: 39.3
+  ground_speed_kts: 244.7
+  heading_deg: 61.97
+  icao24: aa9a30
+  latitude: 40.391328
+  lead_exposure_score: 0.0
+  longitude: -74.583872
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id006 2026-12-29 01:18:13.500000
+  registration: N782YX
+  registration_country: United States
+  source: adsbhub
+  squawk: '1015'
+  timestamp: *id006
+  typecode: E170
+  vertical_rate_fpm: -1280
+- aircraft_type: &id008
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 10450
+  baro_altitude_ft: 10450
+  callsign: AAL3123
+  distance_nm: 14.918
+  estimated_db: 30.8
+  ground_speed_kts: 334.2
+  heading_deg: 47.91
+  icao24: a74679
+  latitude: 40.141948
+  lead_exposure_score: 0.0
+  longitude: -74.582374
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id007 2026-12-29 01:18:13.500000
+  registration: N568UW
+  registration_country: United States
+  source: adsbhub
+  squawk: '2616'
+  timestamp: *id007
+  typecode: A321
+  vertical_rate_fpm: 0
+- aircraft_type: *id008
+  altitude_ft: 7775
+  baro_altitude_ft: 7775
+  callsign: RPA5623
+  distance_nm: 19.948
+  estimated_db: 28.3
+  ground_speed_kts: 231.8
+  heading_deg: 52.54
+  icao24: a1b449
+  latitude: 40.364594
+  lead_exposure_score: 0.0
+  longitude: -74.353943
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id009 2026-12-29 01:18:13.500000
+  registration: N209JQ
+  registration_country: United States
+  source: adsbhub
+  squawk: '4152'
+  timestamp: *id009
+  typecode: E75L
+  vertical_rate_fpm: -960
