@@ -1,0 +1,80 @@
+- aircraft_type: &id003
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 8400
+  baro_altitude_ft: 8400
+  callsign: UAL1168
+  distance_nm: 4.374
+  estimated_db: 41.1
+  ground_speed_kts: 288.0
+  heading_deg: 47.11
+  icao24: a445c7
+  latitude: 40.286167
+  lead_exposure_score: 0.0
+  longitude: -74.861152
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-29 06:05:00
+  registration: N37450
+  registration_country: United States
+  source: adsbhub
+  squawk: '2452'
+  timestamp: *id001
+  typecode: B39M
+  vertical_rate_fpm: -384
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 160
+    noise_profile: 2
+    notes: Airbus A319, Allegiant Air uses at KTTN (FLL/PIE routes)
+    typical_cruise_ft: 37000
+  altitude_ft: 4375
+  baro_altitude_ft: 4375
+  callsign: DAL2552
+  distance_nm: 14.147
+  estimated_db: 41.3
+  ground_speed_kts: 245.9
+  heading_deg: 85.1
+  icao24: a3c5ea
+  latitude: 40.391608
+  lead_exposure_score: 0.0
+  longitude: -74.488491
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-29 06:05:00
+  registration: N342NB
+  registration_country: United States
+  source: adsbhub
+  squawk: '7234'
+  timestamp: *id002
+  typecode: A319
+  vertical_rate_fpm: -64
+- aircraft_type: *id003
+  altitude_ft: 4325
+  baro_altitude_ft: 4325
+  callsign: DAL2846
+  distance_nm: 18.819
+  estimated_db: 28.8
+  ground_speed_kts: 280.7
+  heading_deg: 128.05
+  icao24: a008c9
+  latitude: 40.51674
+  lead_exposure_score: 0.0
+  longitude: -74.453909
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-29 06:05:00
+  registration: N101DU
+  registration_country: United States
+  source: adsbhub
+  squawk: '2626'
+  timestamp: *id004
+  typecode: BCS1
+  vertical_rate_fpm: -1507
