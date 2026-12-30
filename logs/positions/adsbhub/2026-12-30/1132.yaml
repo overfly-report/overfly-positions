@@ -1,0 +1,109 @@
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 186
+    noise_profile: 2
+    notes: Airbus A320 family, Spirit Airlines (NKS) overflies Pennington
+    typical_cruise_ft: 37000
+  altitude_ft: 30000
+  baro_altitude_ft: 30000
+  callsign: AAL1050
+  distance_nm: 13.51
+  estimated_db: 41.2
+  ground_speed_kts: 434.4
+  heading_deg: 227.05
+  icao24: a8d206
+  latitude: 40.3396
+  lead_exposure_score: 0.0
+  longitude: -75.084778
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-30 11:32:52.501000
+  registration: N668AW
+  registration_country: United States
+  source: adsbhub
+  squawk: '3520'
+  timestamp: *id001
+  typecode: A320
+  vertical_rate_fpm: 0
+- aircraft_type: &id003
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 200
+    noise_profile: 1
+    notes: Boeing 737 MAX 8, quieter CFM LEAP engines. Allegiant at KTTN.
+    typical_cruise_ft: 41000
+  altitude_ft: 6850
+  baro_altitude_ft: 6850
+  callsign: UAL425
+  distance_nm: 2.181
+  estimated_db: 56.5
+  ground_speed_kts: 267.6
+  heading_deg: 82.05
+  icao24: a44257
+  latitude: 40.349152
+  lead_exposure_score: 0.0
+  longitude: -74.745608
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-30 11:32:52.501000
+  registration: N37371
+  registration_country: United States
+  source: adsbhub
+  squawk: '0750'
+  timestamp: *id002
+  typecode: B38M
+  vertical_rate_fpm: -768
+- aircraft_type: *id003
+  altitude_ft: 5175
+  baro_altitude_ft: 5175
+  callsign: UAL559
+  distance_nm: 11.539
+  estimated_db: 43.0
+  ground_speed_kts: 252.1
+  heading_deg: 60.79
+  icao24: a1277a
+  latitude: 40.399429
+  lead_exposure_score: 0.0
+  longitude: -74.551331
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-30 11:32:52.501000
+  registration: N17358
+  registration_country: United States
+  source: adsbhub
+  squawk: '2342'
+  timestamp: *id004
+  typecode: B38M
+  vertical_rate_fpm: -960
+- aircraft_type:
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 5025
+  baro_altitude_ft: 5025
+  callsign: UAL83
+  distance_nm: 19.39
+  estimated_db: 28.6
+  ground_speed_kts: 280.5
+  heading_deg: 167.65
+  icao24: a2cb9e
+  latitude: 40.59411
+  lead_exposure_score: 0.0
+  longitude: -74.537367
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-30 11:32:52.501000
+  registration: N27997
+  registration_country: United States
+  source: adsbhub
+  squawk: '0707'
+  timestamp: *id005
+  typecode: B789
+  vertical_rate_fpm: -226
