@@ -1,0 +1,240 @@
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 160
+    noise_profile: 2
+    notes: Airbus A319, Allegiant Air uses at KTTN (FLL/PIE routes)
+    typical_cruise_ft: 37000
+  altitude_ft: 20600
+  baro_altitude_ft: 20600
+  callsign: UAL1012
+  distance_nm: 16.578
+  estimated_db: 39.8
+  ground_speed_kts: 375.7
+  heading_deg: 249.1
+  icao24: ab9078
+  latitude: 40.587081
+  lead_exposure_score: 0.0
+  longitude: -74.933562
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-30 12:35:55.500000
+  registration: N844UA
+  registration_country: United States
+  source: adsbhub
+  squawk: '1565'
+  timestamp: *id001
+  typecode: A319
+  vertical_rate_fpm: 1600
+- aircraft_type: &id006
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 149
+    noise_profile: 2
+    notes: Boeing 737-700
+    typical_cruise_ft: 35000
+  altitude_ft: 28000
+  baro_altitude_ft: 28000
+  callsign: SWA1426
+  distance_nm: 9.664
+  estimated_db: 43.7
+  ground_speed_kts: 431.6
+  heading_deg: 227.07
+  icao24: ace7aa
+  latitude: 40.4702
+  lead_exposure_score: 0.0
+  longitude: -74.90155
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-30 12:35:55.500000
+  registration: N930WN
+  registration_country: United States
+  source: adsbhub
+  squawk: '1326'
+  timestamp: *id002
+  typecode: B737
+  vertical_rate_fpm: 0
+- aircraft_type:
+    category: business-jet-large
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 10
+    noise_profile: 2
+    notes: Learjet 60
+    typical_cruise_ft: 51000
+  altitude_ft: 0
+  baro_altitude_ft: 0
+  callsign: N104RJ
+  distance_nm: 3.333
+  estimated_db: null
+  ground_speed_kts: 0.0
+  heading_deg: null
+  icao24: a01510
+  latitude: 40.281326
+  lead_exposure_score: 0.0
+  longitude: -74.811829
+  on_ground: true
+  position_source: ADS-B
+  query_timestamp: &id003 2026-12-30 12:35:55.500000
+  registration: N104RJ
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id003
+  typecode: LJ60
+  vertical_rate_fpm: null
+- aircraft_type:
+    category: commercial-regional
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 76
+    noise_profile: 2
+    notes: Embraer 170
+    typical_cruise_ft: 37000
+  altitude_ft: 11625
+  baro_altitude_ft: 11625
+  callsign: RPA4449
+  distance_nm: 17.942
+  estimated_db: 34.2
+  ground_speed_kts: 332.0
+  heading_deg: 47.56
+  icao24: a8a0d9
+  latitude: 40.038849
+  lead_exposure_score: 0.0
+  longitude: -74.73053
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-30 12:35:55.500000
+  registration: N655RW
+  registration_country: United States
+  source: adsbhub
+  squawk: '0731'
+  timestamp: *id004
+  typecode: E170
+  vertical_rate_fpm: -1792
+- aircraft_type: &id008
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 4375
+  baro_altitude_ft: 4375
+  callsign: RPA3458
+  distance_nm: 18.232
+  estimated_db: 29.1
+  ground_speed_kts: 285.9
+  heading_deg: 149.76
+  icao24: a9f87d
+  latitude: 40.545044
+  lead_exposure_score: 0.0
+  longitude: -74.50177
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-30 12:35:55.500000
+  registration: N741YX
+  registration_country: United States
+  source: adsbhub
+  squawk: '6773'
+  timestamp: *id005
+  typecode: E75L
+  vertical_rate_fpm: -896
+- aircraft_type: *id006
+  altitude_ft: 33000
+  baro_altitude_ft: 33000
+  callsign: SWA1121
+  distance_nm: 15.834
+  estimated_db: 39.8
+  ground_speed_kts: 481.8
+  heading_deg: 61.89
+  icao24: a2d3b3
+  latitude: 40.198695
+  lead_exposure_score: 0.0
+  longitude: -74.491799
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id007 2026-12-30 12:35:55.500000
+  registration: N281WN
+  registration_country: United States
+  source: adsbhub
+  squawk: '7004'
+  timestamp: *id007
+  typecode: B737
+  vertical_rate_fpm: 0
+- aircraft_type: *id008
+  altitude_ft: 8075
+  baro_altitude_ft: 8075
+  callsign: DAL404
+  distance_nm: 15.983
+  estimated_db: 30.2
+  ground_speed_kts: 277.2
+  heading_deg: 43.83
+  icao24: a44308
+  latitude: 40.219877
+  lead_exposure_score: 0.0
+  longitude: -74.473135
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id009 2026-12-30 12:35:55.500000
+  registration: N374DX
+  registration_country: United States
+  source: adsbhub
+  squawk: '3143'
+  timestamp: *id009
+  typecode: A321
+  vertical_rate_fpm: -192
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 200
+    noise_profile: 1
+    notes: Boeing 737 MAX 8, quieter CFM LEAP engines. Allegiant at KTTN.
+    typical_cruise_ft: 41000
+  altitude_ft: 29000
+  baro_altitude_ft: 29000
+  callsign: SWA2345
+  distance_nm: 16.215
+  estimated_db: 39.8
+  ground_speed_kts: 438.1
+  heading_deg: 39.72
+  icao24: ac289f
+  latitude: 40.238218
+  lead_exposure_score: 0.0
+  longitude: -74.45728
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id010 2026-12-30 12:35:55.500000
+  registration: N8827Q
+  registration_country: United States
+  source: adsbhub
+  squawk: '2436'
+  timestamp: *id010
+  typecode: B38M
+  vertical_rate_fpm: 0
+- aircraft_type: *id008
+  altitude_ft: 3050
+  baro_altitude_ft: 3050
+  callsign: UAL1538
+  distance_nm: 17.83
+  estimated_db: 29.3
+  ground_speed_kts: 220.5
+  heading_deg: 64.48
+  icao24: aa7e9b
+  latitude: 40.396077
+  lead_exposure_score: 0.0
+  longitude: -74.40703
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id011 2026-12-30 12:35:55.500000
+  registration: N77544
+  registration_country: United States
+  source: adsbhub
+  squawk: '6604'
+  timestamp: *id011
+  typecode: B39M
+  vertical_rate_fpm: -448
