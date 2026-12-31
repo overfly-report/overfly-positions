@@ -1,0 +1,103 @@
+- aircraft_type:
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 34025
+  baro_altitude_ft: 34025
+  callsign: DAL1515
+  distance_nm: 17.44
+  estimated_db: 29.1
+  ground_speed_kts: 393.3
+  heading_deg: 230.16
+  icao24: a3323d
+  latitude: 40.54303
+  lead_exposure_score: 0.0
+  longitude: -75.05426
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2026-12-31 12:06:29.501000
+  registration: N305DN
+  registration_country: United States
+  source: adsbhub
+  squawk: '3547'
+  timestamp: *id001
+  typecode: A321
+  vertical_rate_fpm: 0
+- aircraft_type: &id003
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: "Cessna Skyhawk \u2014 most common aircraft in US. The primary source of\
+      \ pattern noise at 39N and KTTN. Audible for 3-5 min per pass at 1500ft AGL."
+    typical_cruise_ft: 8000
+  altitude_ft: 1550
+  baro_altitude_ft: 1550
+  callsign: N2373M
+  distance_nm: 6.123
+  estimated_db: 40.6
+  ground_speed_kts: 98.8
+  heading_deg: 158.63
+  icao24: a2254e
+  latitude: 40.239395
+  lead_exposure_score: 0.01
+  longitude: -74.838684
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2026-12-31 12:06:29.501000
+  registration: N2373M
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id002
+  typecode: C172
+  vertical_rate_fpm: 896
+- aircraft_type: *id003
+  altitude_ft: 500
+  baro_altitude_ft: 500
+  callsign: N543TH
+  distance_nm: 4.303
+  estimated_db: 43.7
+  ground_speed_kts: 78.1
+  heading_deg: 219.81
+  icao24: a6e4c2
+  latitude: 40.26709
+  lead_exposure_score: 0.03
+  longitude: -74.82251
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2026-12-31 12:06:29.501000
+  registration: N543TH
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id004
+  typecode: C172
+  vertical_rate_fpm: 768
+- aircraft_type: *id003
+  altitude_ft: 2775
+  baro_altitude_ft: 2775
+  callsign: N972FG
+  distance_nm: 15.813
+  estimated_db: 32.3
+  ground_speed_kts: 100.8
+  heading_deg: 259.14
+  icao24: ad8b97
+  latitude: 40.199432
+  lead_exposure_score: 0.0
+  longitude: -74.49176
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2026-12-31 12:06:29.501000
+  registration: N972FG
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id005
+  typecode: C172
+  vertical_rate_fpm: 320
