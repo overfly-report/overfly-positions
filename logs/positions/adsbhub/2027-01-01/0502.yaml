@@ -1,0 +1,80 @@
+- aircraft_type:
+    category: helicopter-medium
+    engine_count: 2
+    engine_type: turboshaft
+    max_seats: 5
+    noise_profile: 3
+    notes: Airbus EC135, EMS/police helicopter
+    typical_cruise_ft: 10000
+  altitude_ft: 1900
+  baro_altitude_ft: 1900
+  callsign: N136KY
+  distance_nm: 18.082
+  estimated_db: 39.2
+  ground_speed_kts: 121.1
+  heading_deg: 357.63
+  icao24: a09273
+  latitude: 40.489792
+  lead_exposure_score: 0.0
+  longitude: -75.128113
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2027-01-01 05:02:54.501000
+  registration: N136KY
+  registration_country: United States
+  source: adsbhub
+  squawk: '0472'
+  timestamp: *id001
+  typecode: EC35
+  vertical_rate_fpm: null
+- aircraft_type: &id003
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 10500
+  baro_altitude_ft: 10500
+  callsign: UAL1053
+  distance_nm: 16.682
+  estimated_db: 29.8
+  ground_speed_kts: 336.0
+  heading_deg: 43.19
+  icao24: a12b74
+  latitude: 40.138779
+  lead_exposure_score: 0.0
+  longitude: -75.048279
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2027-01-01 05:02:54.501000
+  registration: N17475
+  registration_country: United States
+  source: adsbhub
+  squawk: '6161'
+  timestamp: *id002
+  typecode: B39M
+  vertical_rate_fpm: -1536
+- aircraft_type: *id003
+  altitude_ft: 7350
+  baro_altitude_ft: 7350
+  callsign: ASA221
+  distance_nm: 18.557
+  estimated_db: 28.9
+  ground_speed_kts: 267.2
+  heading_deg: 127.86
+  icao24: ada51e
+  latitude: 40.614081
+  lead_exposure_score: 0.0
+  longitude: -74.617705
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2027-01-01 05:02:54.501000
+  registration: N979AK
+  registration_country: United States
+  source: adsbhub
+  squawk: '1674'
+  timestamp: *id004
+  typecode: B39M
+  vertical_rate_fpm: -1344
