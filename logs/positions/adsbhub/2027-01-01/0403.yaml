@@ -1,0 +1,110 @@
+- aircraft_type:
+    category: small-piston-single
+    engine_count: 1
+    engine_type: piston
+    max_seats: 4
+    noise_profile: 4
+    notes: "Cessna Skyhawk \u2014 most common aircraft in US. The primary source of\
+      \ pattern noise at 39N and KTTN. Audible for 3-5 min per pass at 1500ft AGL."
+    typical_cruise_ft: 8000
+  altitude_ft: 2875
+  baro_altitude_ft: 2875
+  callsign: N945FG
+  distance_nm: 7.73
+  estimated_db: 38.6
+  ground_speed_kts: 77.8
+  heading_deg: 162.03
+  icao24: ad203f
+  latitude: 40.207581
+  lead_exposure_score: 0.01
+  longitude: -74.820007
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2027-01-01 04:03:04.001000
+  registration: N945FG
+  registration_country: United States
+  source: adsbhub
+  squawk: '1200'
+  timestamp: *id001
+  typecode: C172
+  vertical_rate_fpm: 640
+- aircraft_type: &id004
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 9700
+  baro_altitude_ft: 9700
+  callsign: ASH4053
+  distance_nm: 15.156
+  estimated_db: 30.7
+  ground_speed_kts: 347.6
+  heading_deg: 47.91
+  icao24: abdcb5
+  latitude: 40.119463
+  lead_exposure_score: 0.0
+  longitude: -74.614896
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2027-01-01 04:03:04.001000
+  registration: N86322
+  registration_country: United States
+  source: adsbhub
+  squawk: '0560'
+  timestamp: *id002
+  typecode: E75L
+  vertical_rate_fpm: 0
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 186
+    noise_profile: 2
+    notes: Airbus A320 family, Spirit Airlines (NKS) overflies Pennington
+    typical_cruise_ft: 37000
+  altitude_ft: 22475
+  baro_altitude_ft: 22475
+  callsign: JBU225
+  distance_nm: 10.949
+  estimated_db: 43.1
+  ground_speed_kts: 329.9
+  heading_deg: 258.28
+  icao24: a67883
+  latitude: 40.261448
+  lead_exposure_score: 0.0
+  longitude: -74.569203
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id003 2027-01-01 04:03:04.001000
+  registration: N516JB
+  registration_country: United States
+  source: adsbhub
+  squawk: '1765'
+  timestamp: *id003
+  typecode: A320
+  vertical_rate_fpm: 1856
+- aircraft_type: *id004
+  altitude_ft: 9150
+  baro_altitude_ft: 9150
+  callsign: DAL520
+  distance_nm: 17.065
+  estimated_db: 29.6
+  ground_speed_kts: 290.7
+  heading_deg: 44.02
+  icao24: a422f7
+  latitude: 40.253906
+  lead_exposure_score: 0.0
+  longitude: -74.430688
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id005 2027-01-01 04:03:04.001000
+  registration: N366DX
+  registration_country: United States
+  source: adsbhub
+  squawk: '5625'
+  timestamp: *id005
+  typecode: A321
+  vertical_rate_fpm: -1344
