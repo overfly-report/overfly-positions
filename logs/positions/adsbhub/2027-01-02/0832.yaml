@@ -1,0 +1,51 @@
+- aircraft_type: &id002
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 29975
+  baro_altitude_ft: 29975
+  callsign: UAL997
+  distance_nm: 10.544
+  estimated_db: 33.0
+  ground_speed_kts: 426.7
+  heading_deg: 263.54
+  icao24: a2a300
+  latitude: 40.24008
+  lead_exposure_score: 0.0
+  longitude: -74.983874
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2027-01-02 08:32:01.002000
+  registration: N26910
+  registration_country: United States
+  source: adsbhub
+  squawk: '2312'
+  timestamp: *id001
+  typecode: B788
+  vertical_rate_fpm: -73
+- aircraft_type: *id002
+  altitude_ft: 38975
+  baro_altitude_ft: 38975
+  callsign: AMX003
+  distance_nm: 17.686
+  estimated_db: 28.8
+  ground_speed_kts: 512.7
+  heading_deg: 51.1
+  icao24: 0d085d
+  latitude: 40.046448
+  lead_exposure_score: 0.0
+  longitude: -74.707092
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id003 2027-01-02 08:32:01.002000
+  registration: XA-AMR
+  registration_country: Mexico
+  source: adsbhub
+  squawk: '3237'
+  timestamp: *id003
+  typecode: B788
+  vertical_rate_fpm: -73
