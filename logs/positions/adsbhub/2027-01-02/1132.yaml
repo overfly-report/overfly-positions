@@ -1,0 +1,80 @@
+- aircraft_type:
+    category: commercial-narrowbody
+    engine_count: 2
+    engine_type: turbofan
+    max_seats: 189
+    noise_profile: 2
+    notes: Boeing 737-800, Southwest/United
+    typical_cruise_ft: 37000
+  altitude_ft: 22000
+  baro_altitude_ft: 22000
+  callsign: SWA792
+  distance_nm: 13.021
+  estimated_db: 41.7
+  ground_speed_kts: 359.5
+  heading_deg: 227.48
+  icao24: abec03
+  latitude: 40.338272
+  lead_exposure_score: 0.0
+  longitude: -75.074097
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id001 2027-01-02 11:32:27.500000
+  registration: N8676A
+  registration_country: United States
+  source: adsbhub
+  squawk: '3432'
+  timestamp: *id001
+  typecode: B738
+  vertical_rate_fpm: -1600
+- aircraft_type: &id003
+    category: unknown
+    engine_count: 0
+    engine_type: unknown
+    max_seats: 0
+    noise_profile: 0
+    notes: Type code not in database
+    typical_cruise_ft: 0
+  altitude_ft: 20500
+  baro_altitude_ft: 20500
+  callsign: AAL2991
+  distance_nm: 9.378
+  estimated_db: 34.4
+  ground_speed_kts: 364.7
+  heading_deg: 235.61
+  icao24: a10614
+  latitude: 40.432108
+  lead_exposure_score: 0.0
+  longitude: -74.948793
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id002 2027-01-02 11:32:27.500000
+  registration: N165US
+  registration_country: United States
+  source: adsbhub
+  squawk: '7144'
+  timestamp: *id002
+  typecode: A321
+  vertical_rate_fpm: 1792
+- aircraft_type: *id003
+  altitude_ft: 16875
+  baro_altitude_ft: 16875
+  callsign: JBU751
+  distance_nm: 18.609
+  estimated_db: 28.8
+  ground_speed_kts: 350.4
+  heading_deg: 238.9
+  icao24: ac7b1b
+  latitude: 40.247156
+  lead_exposure_score: 0.0
+  longitude: -74.398103
+  on_ground: false
+  position_source: ADS-B
+  query_timestamp: &id004 2027-01-02 11:32:27.500000
+  registration: N903JB
+  registration_country: United States
+  source: adsbhub
+  squawk: '1635'
+  timestamp: *id004
+  typecode: A321
+  vertical_rate_fpm: 0
